@@ -1,7 +1,27 @@
 {
- "generated": "2026-11-29T15:53:30Z",
+ "generated": "2026-11-29T18:59:45Z",
  "errors": [],
  "items": [
+  {
+   "title": "SP Group asks Tata Sons for ₹25,000-crore buyback",
+   "link": "https://www.thehindu.com/business/Industry/sp-group-asks-tata-sons-for-25000-crore-buyback/article71758327.ece",
+   "source": "The Hindu – Business",
+   "category": "India",
+   "published": "2026-11-29T17:24:38Z",
+   "summary": "SP Group has asked for the monetisation to be considered a standalone commercial transaction, not a capital restructuring exercise",
+   "tags": []
+  },
+  {
+   "title": "FPIs invest record ₹1.54 lakh crore in Indian equities in November",
+   "link": "https://www.thehindu.com/business/markets/fpis-invest-record-154-lakh-crore-in-indian-equities-in-november/article71757930.ece",
+   "source": "The Hindu – Business",
+   "category": "India",
+   "published": "2026-11-29T17:09:23Z",
+   "summary": "Foreign portfolio investors return after two months of outflows; the highest-ever monthly FPI inflow, according to NSDL data, is driven by a global sell-off in AI-linked stocks and robust earnings growth of domestic…",
+   "tags": [
+    "Equities"
+   ]
+  },
   {
    "title": "TCS, Tata Steel, Tata Motors shares in top focus on Mon, Nov 30 amid important Tata Sons board meeting - Agenda details",
    "link": "https://www.livemint.com/market/stock-market-news/tcs-tata-steel-tata-motors-shares-in-top-focus-on-mon-nov-30-amid-important-tata-sons-board-meeting-agenda-details-11795963156999.html",
@@ -4084,29 +4104,6 @@
    "published": "2026-11-25T14:37:44Z",
    "summary": "The Fuel Bank Foundation says many homes are already cutting back and struggling with bills.",
    "tags": []
-  },
-  {
-   "title": "LG Electronics shares to be in focus as promoter to sell 2% stake to meet public float norms; check details",
-   "link": "https://www.livemint.com/market/lg-electronics-shares-to-be-in-focus-as-promoter-to-sell-2-stake-to-meet-public-float-norms-check-details-11795612944008.html",
-   "source": "Mint – Markets",
-   "category": "India",
-   "published": "2026-11-25T14:01:25Z",
-   "summary": "LG Electronics Inc. plans to sell up to 2% of LG Electronics India through a block deal at a floor price of ₹1,709.30 per share, raising about ₹2,320.5 crore to meet minimum public shareholding rules. The sale would…",
-   "tags": [
-    "Equities"
-   ]
-  },
-  {
-   "title": "Stock indices gain 1.85%, rupee surges to 8-month high aided by foreign inflows, low crude prices",
-   "link": "https://www.thehindu.com/business/markets/sensex-jumps-1502-points-nifty-surges-to-25819-on-foreign-fund-inflows-lower-crude-oil/article71742244.ece",
-   "source": "The Hindu – Business",
-   "category": "India",
-   "published": "2026-11-25T13:52:00Z",
-   "summary": "Investors' wealth went up by ₹3.49 lakh crore to ₹5,12,48,042.08 crore (USD 5.54 trillion) on November 25",
-   "tags": [
-    "FX",
-    "Oil"
-   ]
   }
  ]
 }
