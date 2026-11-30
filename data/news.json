@@ -1,7 +1,36 @@
 {
- "generated": "2026-11-30T19:15:20Z",
+ "generated": "2026-11-30T22:06:32Z",
  "errors": [],
  "items": [
+  {
+   "title": "Trump administration issues new warning to U.S. companies about risks in China",
+   "link": "https://www.thehindu.com/news/international/trump-administration-issues-new-warning-to-us-companies-about-risks-in-china/article71762744.ece",
+   "source": "The Hindu – Business",
+   "category": "India",
+   "published": "2026-11-30T21:19:07Z",
+   "summary": "The notice comes as the outcry over chipmaker Nvidia and its CEO, Jensen Huang, has reached fever pitch in Washington but also just weeks after President Donald Trump visited China and boasted of his close ties with…",
+   "tags": []
+  },
+  {
+   "title": "Raw sugar consolidates last weeks strong gains, cocoa plunges",
+   "link": "https://www.livemint.com/market/raw-sugar-consolidates-last-weeks-strong-gains-cocoa-plunges-11796069383524.html",
+   "source": "Mint – Markets",
+   "category": "India",
+   "published": "2026-11-30T20:09:43Z",
+   "summary": "GLOBAL-SOFTS (UPDATE 2):SOFTS-Raw sugar consolidates last week's strong gains, cocoa plunges",
+   "tags": []
+  },
+  {
+   "title": "Wall Street climbs; Alphabet and other AI stocks rebound",
+   "link": "https://www.livemint.com/market/wall-street-climbs-alphabet-and-other-ai-stocks-rebound-11796067180633.html",
+   "source": "Mint – Markets",
+   "category": "India",
+   "published": "2026-11-30T19:33:00Z",
+   "summary": "USA-STOCKS/ (UPDATE 5):US STOCKS-Wall Street climbs; Alphabet and other AI stocks rebound",
+   "tags": [
+    "Equities"
+   ]
+  },
   {
    "title": "American Dream Bondholders to Get 37% of Interest Due to Them",
    "link": "https://www.livemint.com/market/american-dream-bondholders-to-get-37-of-interest-due-to-them-11796065698449.html",
@@ -276,7 +305,7 @@
    "tags": []
   },
   {
-   "title": "Nasdaq jumps over 1% as tech stocks help Wall Street pare November losses: Stock Market Live Updates",
+   "title": "US market ends higher as AI stocks extend rebound; S&P 500 posts second gain: Stock Market Highlights",
    "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/stock-market-live-updates-dow-jones-nasdaq-sp-500-fed-rate-hike-meta-tesla-nvidia-micron-amd-anthropic-treasury-yield-news-30th-november-2026/liveblog/136297733.cms",
    "source": "Economic Times – Markets",
    "category": "India",
@@ -611,6 +640,18 @@
    "summary": "Kitex Garments shares hit their 20% upper circuit as labour unrest and higher costs in Bangladesh prompted fashion retailers to redirect orders to Asian markets, with India receiving the largest share. Analysts cited…",
    "tags": [
     "Equities"
+   ]
+  },
+  {
+   "title": "Gold heads for third monthly drop on higher dollar and rate-hike bets",
+   "link": "https://www.livemint.com/market/gold-prices-recovery-30-pc-yoy-q4-2027-around-rs-425891-per-28-grams-jp-morgan-strategist-why-demand-rise-policy-dollar-11796016400195.html",
+   "source": "Mint – Markets",
+   "category": "India",
+   "published": "2026-11-30T06:54:09Z",
+   "summary": "GLOBAL-PRECIOUS:Gold heads for third monthly drop on higher dollar and rate-hike bets",
+   "tags": [
+    "FX",
+    "Gold"
    ]
   },
   {
@@ -4044,47 +4085,6 @@
    "category": "Central banks",
    "published": "2026-11-26T12:30:00Z",
    "summary": "",
-   "tags": []
-  },
-  {
-   "title": "NSE among 6 stocks hitting 52-week highs; stock rallies up to 35% in a month",
-   "link": "https://economictimes.indiatimes.com/markets/stocks/news/nse-among-6-stocks-hitting-52-week-highs-stock-rallies-up-to-35-in-a-month/slideshow/136192775.cms",
-   "source": "Economic Times – Markets",
-   "category": "India",
-   "published": "2026-11-26T12:28:07Z",
-   "summary": "Six BSE 100 stocks, including NSE, DLF and Prestige Estates, hit fresh 52-week highs on Thursday. NSE led monthly gains, surging 35%, followed by Prestige Estates at 32%.",
-   "tags": [
-    "Equities"
-   ]
-  },
-  {
-   "title": "Circuit-to-circuit stock finds no seller for 21 days in a row | Bonus, stock split, dividend record date awaited",
-   "link": "https://www.livemint.com/market/stock-market-news/circuittocircuit-stock-sc-agrotech-finds-no-seller-for-21-days-in-a-row-bonus-stock-split-dividend-record-date-11795694308081.html",
-   "source": "Mint – Markets",
-   "category": "India",
-   "published": "2026-11-26T12:24:12Z",
-   "summary": "Circuit-to-circuit stock: The stock hit a fresh all-time high of ₹92.09 on Thursday, November 26, after rising 4.99% during the session.",
-   "tags": []
-  },
-  {
-   "title": "Nifty surges over 12% in November, eyes biggest monthly gain in six years; BSE, Eternal, Trent among top gainers",
-   "link": "https://www.livemint.com/market/stock-market-news/nifty-surges-over-12-in-november-eyes-biggest-monthly-gain-in-six-years-bse-eternal-trent-among-top-gainers-11795694066553.html",
-   "source": "Mint – Markets",
-   "category": "India",
-   "published": "2026-11-26T12:20:20Z",
-   "summary": "The Nifty 50 has rebounded 12.3% in November, putting it on track for its strongest monthly gain since April 2020. Lower oil prices, changing global AI investment sentiment and improved earnings prospects have supported…",
-   "tags": [
-    "Oil",
-    "Equities"
-   ]
-  },
-  {
-   "title": "New boss appointed to lead Travelodge",
-   "link": "https://www.bbc.co.uk/news/articles/cqx2wx89kg0eo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "category": "Global",
-   "published": "2026-11-26T12:03:49Z",
-   "summary": "The new CEO will lead the Thame-based company from 1 December following Jo Boydell's resignation.",
    "tags": []
   }
  ]
