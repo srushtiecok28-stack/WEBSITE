@@ -1,16 +1,132 @@
 {
- "generated": "2026-11-30T16:14:06Z",
+ "generated": "2026-11-30T19:15:20Z",
  "errors": [],
  "items": [
+  {
+   "title": "American Dream Bondholders to Get 37% of Interest Due to Them",
+   "link": "https://www.livemint.com/market/american-dream-bondholders-to-get-37-of-interest-due-to-them-11796065698449.html",
+   "source": "Mint – Markets",
+   "category": "India",
+   "published": "2026-11-30T19:08:18Z",
+   "summary": "Holders of about $800 million of municipal bonds issued to finance the American Dream megamall and entertainment complex in New Jersey will receive about 37% of interest due Tuesday, according to a securities filing.",
+   "tags": []
+  },
+  {
+   "title": "Copper Posts Worst Month Since 2011 as Dollar Adds to Pressure",
+   "link": "https://www.livemint.com/market/copper-posts-worst-month-since-2011-as-dollar-adds-to-pressure-11796064827820.html",
+   "source": "Mint – Markets",
+   "category": "India",
+   "published": "2026-11-30T18:53:47Z",
+   "summary": "Copper capped its biggest monthly decline since September 2011, posing the strongest challenge yet to a rally that had drawn in investors betting on tighter supplies and booming demand from artificial intelligence.",
+   "tags": [
+    "FX"
+   ]
+  },
+  {
+   "title": "Flights resume at Edinburgh Airport after 'scary' EasyJet plane incident",
+   "link": "https://www.bbc.co.uk/news/articles/cmy0ey401g65o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "category": "Global",
+   "published": "2026-11-30T18:40:42Z",
+   "summary": "Staff at the airport were made aware of a malfunction with the plane from Belfast and an emergency response was launched.",
+   "tags": []
+  },
+  {
+   "title": "East Midlands Railway to enter public ownership in May",
+   "link": "https://www.bbc.co.uk/news/articles/c5vg2k1949w8o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "category": "Global",
+   "published": "2026-11-30T18:28:22Z",
+   "summary": "The transfer comes as part of the government's programme to move passenger rail services into public ownership.",
+   "tags": []
+  },
   {
    "title": "Tata Sons Board clears listing plan, rejects Noel Tata’s restructuring proposal",
    "link": "https://www.thehindu.com/business/tata-sons-board-clears-listing-plan-rejects-noel-tatas-restructuring-proposal/article71761925.ece",
    "source": "The Hindu – Business",
    "category": "India",
-   "published": "2026-11-30T16:06:38Z",
+   "published": "2026-11-30T17:53:47Z",
    "summary": "Mr. Noel Tata voted out, Mr. Chandrasekaran gave his casting vote to ensure RBI’s directives are implemented.",
    "tags": [
     "RBI"
+   ]
+  },
+  {
+   "title": "India’s 5G users to cross 1.2 bn by 2032 as data usage soars: Ericsson",
+   "link": "https://www.thehindu.com/business/indias-5g-users-to-cross-12-bn-by-2032-as-data-usage-soars-ericsson/article71761449.ece",
+   "source": "The Hindu – Business",
+   "category": "India",
+   "published": "2026-11-30T17:53:08Z",
+   "summary": "Average monthly data usage per active smartphone in India is expected to hit 41 GB by the end of 2026 and climb to 77 GB by 2032—well above the projected global average of 46 GB",
+   "tags": []
+  },
+  {
+   "title": "BPCL’s ₹1.27-lakh cr. Andhra refinery to produce 5.4 MT of fuels, 3.4 MT of petrochemicals",
+   "link": "https://www.thehindu.com/business/Industry/bpcls-127-lakh-cr-andhra-refinery-to-produce-54-mt-of-fuels-34-mt-of-petrochemicals/article71762385.ece",
+   "source": "The Hindu – Business",
+   "category": "India",
+   "published": "2026-11-30T17:47:43Z",
+   "summary": "BPCL Chairman and Managing Director Sanjay Khanna said four to five companies had expressed interest in partnering with the company in the Andhra Pradesh project.",
+   "tags": []
+  },
+  {
+   "title": "IGU sees LNG trucking as key to India’s cleaner, cheaper freight future",
+   "link": "https://www.thehindu.com/business/igu-sees-lng-trucking-as-key-to-indias-cleaner-cheaper-freight-future/article71762181.ece",
+   "source": "The Hindu – Business",
+   "category": "India",
+   "published": "2026-11-30T17:34:42Z",
+   "summary": "",
+   "tags": []
+  },
+  {
+   "title": "Zydus to acquire Swiss injectable drugmaker Sintetica",
+   "link": "https://www.thehindu.com/business/Industry/zydus-to-acquire-swiss-injectable-drugmaker-sintetica/article71761948.ece",
+   "source": "The Hindu – Business",
+   "category": "India",
+   "published": "2026-11-30T17:06:09Z",
+   "summary": "Acquisition is at an enterprise value of CHF 190 million and set to boost Zydus’ presence in Europe, particularly DACH region",
+   "tags": [
+    "FX"
+   ]
+  },
+  {
+   "title": "AI ROI targets likely to elude over half of Indian CIOs in 2027: Forrester",
+   "link": "https://www.thehindu.com/business/Industry/ai-roi-targets-likely-to-elude-over-half-of-indian-cios-in-2027-forrester/article71761637.ece",
+   "source": "The Hindu – Business",
+   "category": "India",
+   "published": "2026-11-30T17:01:22Z",
+   "summary": "The report identifies 10 trends expected to shape India’s technology landscape, with enterprise modernisation, autonomous AI agents and financial services emerging as major areas of transformation.",
+   "tags": []
+  },
+  {
+   "title": "British American Tobacco exits ITC Hotels, offloads 6.3% stake for Rs 2,340 crore",
+   "link": "https://economictimes.indiatimes.com/markets/stocks/news/british-american-tobacco-exits-itc-hotels-offloads-6-3-stake-for-rs-2340-crore/articleshow/136302560.cms",
+   "source": "Economic Times – Markets",
+   "category": "India",
+   "published": "2026-11-30T16:48:14Z",
+   "summary": "British American Tobacco completely exited its stake in ITC Hotels by selling 13.07 crore shares. The shares were sold for Rs 2,340 crore through an accelerated book-building process. Franklin Templeton Mutual Fund…",
+   "tags": [
+    "Equities"
+   ]
+  },
+  {
+   "title": "IIP growth surges to series-high of 13.2% in October 2026 on low-base effect",
+   "link": "https://www.thehindu.com/business/Economy/iip-growth-surges-to-series-high-of-132-in-october-2026-on-low-base-effect/article71761184.ece",
+   "source": "The Hindu – Business",
+   "category": "India",
+   "published": "2026-11-30T16:40:37Z",
+   "summary": "While several sub-sectors in the IIP saw growth hitting record highs in October 2026, this was mostly due to their contraction in October last year",
+   "tags": []
+  },
+  {
+   "title": "Nifty reclaims 26,000, erases 2026 losses as record FPI inflows fuel November rally",
+   "link": "https://www.thehindu.com/business/nifty-reclaims-26000-erases-2026-losses-as-record-fpi-inflows-fuel-november-rally/article71761198.ece",
+   "source": "The Hindu – Business",
+   "category": "India",
+   "published": "2026-11-30T16:25:03Z",
+   "summary": "The rally was broad-based, with all sectoral indices except Media ending in the green.",
+   "tags": [
+    "Equities"
    ]
   },
   {
@@ -20,15 +136,6 @@
    "category": "Global",
    "published": "2026-11-30T16:04:08Z",
    "summary": "The support is to be passed on to lower-income households in council tax bands E to H, John Swinney says.",
-   "tags": []
-  },
-  {
-   "title": "IGU sees LNG trucking as key to India’s cleaner, cheaper freight future",
-   "link": "https://www.thehindu.com/business/igu-sees-lng-trucking-as-key-to-indias-cleaner-cheaper-freight-future/article71762181.ece",
-   "source": "The Hindu – Business",
-   "category": "India",
-   "published": "2026-11-30T15:54:35Z",
-   "summary": "",
    "tags": []
   },
   {
@@ -49,15 +156,6 @@
    "category": "India",
    "published": "2026-11-30T15:41:05Z",
    "summary": "India emerged as the world's largest initial public offering (IPO) market in October, recording 46 listings and raising approximately USD 4.9 billion, as the country's primary capital market activity remained strong…",
-   "tags": []
-  },
-  {
-   "title": "Flights resume at Edinburgh Airport after EasyJet plane incident",
-   "link": "https://www.bbc.co.uk/news/articles/cmy0ey401g65o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "category": "Global",
-   "published": "2026-11-30T15:40:24Z",
-   "summary": "Staff at the airport were made aware of a malfunction with the plane from Belfast and an emergency response was launched.",
    "tags": []
   },
   {
@@ -137,26 +235,6 @@
    ]
   },
   {
-   "title": "Zydus to acquire Swiss injectable drugmaker Sintetica",
-   "link": "https://www.thehindu.com/business/Industry/zydus-to-acquire-swiss-injectable-drugmaker-sintetica/article71761948.ece",
-   "source": "The Hindu – Business",
-   "category": "India",
-   "published": "2026-11-30T15:07:16Z",
-   "summary": "Acquisition is at an enterprise value of CHF 190 million and set to boost Zydus’ presence in Europe, particularly DACH region",
-   "tags": [
-    "FX"
-   ]
-  },
-  {
-   "title": "AI ROI targets likely to elude over half of Indian CIOs in 2027: Forrester",
-   "link": "https://www.thehindu.com/business/Industry/ai-roi-targets-likely-to-elude-over-half-of-indian-cios-in-2027-forrester/article71761637.ece",
-   "source": "The Hindu – Business",
-   "category": "India",
-   "published": "2026-11-30T14:57:24Z",
-   "summary": "The report identifies 10 trends expected to shape India’s technology landscape, with enterprise modernisation, autonomous AI agents and financial services emerging as major areas of transformation.",
-   "tags": []
-  },
-  {
    "title": "BIF bats for more satcom operators; says it ought to boost competition, connectivity",
    "link": "https://www.thehindu.com/business/Industry/bif-bats-for-more-satcom-operators-says-it-ought-to-boost-competition-connectivity/article71760950.ece",
    "source": "The Hindu – Business",
@@ -189,26 +267,6 @@
    ]
   },
   {
-   "title": "IIP growth surges to series-high of 13.2% in October 2026 on low-base effect",
-   "link": "https://www.thehindu.com/business/Economy/iip-growth-surges-to-series-high-of-132-in-october-2026-on-low-base-effect/article71761184.ece",
-   "source": "The Hindu – Business",
-   "category": "India",
-   "published": "2026-11-30T14:13:51Z",
-   "summary": "While several sub-sectors in the IIP saw growth hitting record highs in October 2026, this was mostly due to their contraction in October last year",
-   "tags": []
-  },
-  {
-   "title": "Nifty reclaims 26,000, erases 2026 losses as record FPI inflows fuel November rally",
-   "link": "https://www.thehindu.com/business/nifty-reclaims-26000-erases-2026-losses-as-record-fpi-inflows-fuel-november-rally/article71761198.ece",
-   "source": "The Hindu – Business",
-   "category": "India",
-   "published": "2026-11-30T13:53:20Z",
-   "summary": "The rally was broad-based, with all sectoral indices except Media ending in the green.",
-   "tags": [
-    "Equities"
-   ]
-  },
-  {
    "title": "GST registration cancellation to go automatic from Dec. 1, refund process streamlined",
    "link": "https://www.thehindu.com/business/gst-registration-cancellation-to-go-automatic-from-dec-1-refund-process-streamlined/article71760647.ece",
    "source": "The Hindu – Business",
@@ -218,7 +276,7 @@
    "tags": []
   },
   {
-   "title": "Anthropic CEO plans to limit AI model gains, shares rise 8%; US stocks edge higher : Stock Market Live Updates",
+   "title": "Nasdaq jumps over 1% as tech stocks help Wall Street pare November losses: Stock Market Live Updates",
    "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/stock-market-live-updates-dow-jones-nasdaq-sp-500-fed-rate-hike-meta-tesla-nvidia-micron-amd-anthropic-treasury-yield-news-30th-november-2026/liveblog/136297733.cms",
    "source": "Economic Times – Markets",
    "category": "India",
@@ -4028,68 +4086,6 @@
    "published": "2026-11-26T12:03:49Z",
    "summary": "The new CEO will lead the Thame-based company from 1 December following Jo Boydell's resignation.",
    "tags": []
-  },
-  {
-   "title": "Swami Ramdev fame company announces 2nd interim dividend; check amount, record date, history",
-   "link": "https://www.livemint.com/market/stock-market-news/swami-ramdev-fame-company-patanjali-foods-announces-2nd-interim-dividend-check-amount-record-date-history-11795691413030.html",
-   "source": "Mint – Markets",
-   "category": "India",
-   "published": "2026-11-26T11:52:20Z",
-   "summary": "Patanjali Foods dividend 2026: Patanjali Foods has maintained a consistent dividend-paying track record, having rewarded shareholders with regular payouts since 2022.",
-   "tags": []
-  },
-  {
-   "title": "Check Nifty target, Top Stocks to Buy: PL Capital adds HUL, Astral, Grindwell to high-conviction list | Full List",
-   "link": "https://www.livemint.com/market/stock-market-news/check-nifty-target-top-stocks-to-buy-pl-capital-adds-hul-astral-grindwell-to-high-conviction-list-full-list-11795685183310.html",
-   "source": "Mint – Markets",
-   "category": "India",
-   "published": "2026-11-26T11:43:22Z",
-   "summary": "PL Capital raised its 12-month Nifty 50 target to 28,561 from 27,589, maintaining a cautiously optimistic outlook. It added Hindustan Unilever, Astral and Grindwell Norton to its high-conviction stock picks, while…",
-   "tags": [
-    "Equities"
-   ]
-  },
-  {
-   "title": "Cement stocks still face earnings downgrade risk: BNP's Nirransh Jain",
-   "link": "https://www.livemint.com/market/mark-to-market/cement-stocks-still-face-earnings-downgrade-risk-bnps-nirransh-jain-11795682286557.html",
-   "source": "Mint – Markets",
-   "category": "India",
-   "published": "2026-11-26T11:29:48Z",
-   "summary": "A wave of M&amp;A has left major players controlling 60% of sector capacity, but consolidation is far from over despite a likely pause as companies integrate recent acquisitions.",
-   "tags": [
-    "Equities"
-   ]
-  },
-  {
-   "title": "Stock markets rally for 2nd day on foreign fund inflows, buying in IT shares",
-   "link": "https://www.thehindu.com/business/markets/stock-markets-rally-for-2nd-day-on-foreign-fund-inflows-buying-in-it-shares/article71746150.ece",
-   "source": "The Hindu – Business",
-   "category": "India",
-   "published": "2026-11-26T11:26:43Z",
-   "summary": "Foreign Institutional Investors bought equities worth ₹4,479.08 crore on November 25, according to exchange data",
-   "tags": [
-    "Equities"
-   ]
-  },
-  {
-   "title": "Drivers over 70 face eye tests every three years under new plans",
-   "link": "https://www.bbc.co.uk/news/articles/cjqlqerzv1eyo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "category": "Global",
-   "published": "2026-11-26T11:21:45Z",
-   "summary": "The changes could see drivers over 70 stripped of licences if they do not meet standards.",
-   "tags": []
-  },
-  {
-   "title": "Can Trump's tariffs fast-track India-US trade deal? Jefferies decodes — KEI, Welspun, Cipla, SRF, other stocks to watch",
-   "link": "https://www.livemint.com/market/stock-market-news/can-trumps-tariffs-fast-track-india-us-trade-deal-jefferies-decodes-kei-welspun-cipla-srf-other-stocks-to-watch-11795689679046.html",
-   "source": "Mint – Markets",
-   "category": "India",
-   "published": "2026-11-26T11:18:02Z",
-   "summary": "Trump's tariffs on India: The Jefferies India believes the India-US trade deal would bring down the US tariffs from 25% to 17%",
-   "tags": [
-    "Equities"
-   ]
   }
  ]
 }
