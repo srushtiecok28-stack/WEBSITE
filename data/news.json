@@ -1,7 +1,66 @@
 {
- "generated": "2026-12-01T20:07:31Z",
+ "generated": "2026-12-01T22:49:50Z",
  "errors": [],
  "items": [
+  {
+   "title": "Discount retailer Poundstretcher up for sale, boss tells staff",
+   "link": "https://www.bbc.co.uk/news/articles/c5kg7drm3gv0o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "category": "Global",
+   "published": "2026-12-01T22:23:25Z",
+   "summary": "The discount chain has been put on the market just days after the collapse of rival Poundland.",
+   "tags": []
+  },
+  {
+   "title": "Goldman’s New AI Trade: Buy SpaceX Chip Debt, Sell Data Centers",
+   "link": "https://www.livemint.com/market/goldmans-new-ai-trade-buy-spacex-chip-debt-sell-data-centers-11796163580526.html",
+   "source": "Mint – Markets",
+   "category": "India",
+   "published": "2026-12-01T22:19:40Z",
+   "summary": "Bankers at Goldman Sachs Group Inc. are recommending that investors buy SpaceX-related chip bonds it helped underwrite last month, arguing the notes pay similar income for less risk when compared to data center debt.",
+   "tags": []
+  },
+  {
+   "title": "Traders Place Big Options Bet on Fed Cuts as Soon as Late 2027",
+   "link": "https://www.livemint.com/market/traders-place-big-options-bet-on-fed-cuts-as-soon-as-late-2027-11796163274237.html",
+   "source": "Mint – Markets",
+   "category": "India",
+   "published": "2026-12-01T22:14:33Z",
+   "summary": "A massive position is building in the options market that will pay off handsomely if the Federal Reserve pivots to cutting interest rates as soon as a year from now, even as traders lock in expectations for rate…",
+   "tags": [
+    "Rates",
+    "Fed"
+   ]
+  },
+  {
+   "title": "Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy",
+   "link": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "category": "Global",
+   "published": "2026-12-01T21:10:26Z",
+   "summary": "The Nvidia CEO is facing questions from members of two congressional committees on Capitol Hill.",
+   "tags": []
+  },
+  {
+   "title": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant payments infrastructure",
+   "link": "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm",
+   "source": "Federal Reserve",
+   "category": "Central banks",
+   "published": "2026-12-01T21:00:00Z",
+   "summary": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant payments infrastructure",
+   "tags": [
+    "Fed"
+   ]
+  },
+  {
+   "title": "Credit Faces Tough 2027 on Default Risk: Markets Pulse",
+   "link": "https://www.livemint.com/market/credit-faces-tough-2027-on-default-risk-markets-pulse-11796158628473.html",
+   "source": "Mint – Markets",
+   "category": "India",
+   "published": "2026-12-01T20:57:08Z",
+   "summary": "Global credit markets face rising defaults among the weakest borrowers that will ripple through to other corners of the asset class via higher borrowing costs, according to the latest Markets Pulse survey.",
+   "tags": []
+  },
   {
    "title": "Gold declines as firm dollar weighs; US jobs data in focus",
    "link": "https://www.livemint.com/market/gold-declines-as-firm-dollar-weighs-us-jobs-data-in-focus-11796153867612.html",
@@ -34,24 +93,6 @@
     "FX",
     "Oil"
    ]
-  },
-  {
-   "title": "Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy",
-   "link": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "category": "Global",
-   "published": "2026-12-01T19:04:12Z",
-   "summary": "The Nvidia CEO is facing questions from members of two congressional committees on Capitol Hill.",
-   "tags": []
-  },
-  {
-   "title": "Discount retailer Poundstretcher up for sale, boss tells staff",
-   "link": "https://www.bbc.co.uk/news/articles/c5kg7drm3gv0o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "category": "Global",
-   "published": "2026-12-01T18:19:26Z",
-   "summary": "The discount chain has been put on the market just days after the collapse of rival Poundland.",
-   "tags": []
   },
   {
    "title": "Tata Group stocks rise up to 12% after Tata Sons board sets IPO plan in motion",
@@ -311,7 +352,7 @@
    "tags": []
   },
   {
-   "title": "Nasdaq jumps over 1% as AI stocks help Wall Street recoup more losses: Stock Market Live Updates",
+   "title": "Nasdaq, S&P 500 hit two-week highs as AI stocks stabilise: Stock Market Highlights",
    "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/stock-market-live-updates-dow-jones-nasdaq-sp-500-meta-tesla-nvidia-anthropic-amazon-amd-broadcom-fed-rate-hike-treasury-yield-news-1-december-2026/liveblog/136333379.cms",
    "source": "Economic Times – Markets",
    "category": "India",
@@ -4035,49 +4076,6 @@
    "tags": [
     "Rates",
     "FX"
-   ]
-  },
-  {
-   "title": "Canadian dollar holds on to weekly gain as investors bet on December rate hike",
-   "link": "https://www.livemint.com/market/canadian-dollar-holds-on-to-weekly-gain-as-investors-bet-on-december-rate-hike-11795807102867.html",
-   "source": "Mint – Markets",
-   "category": "India",
-   "published": "2026-11-27T19:18:22Z",
-   "summary": "CANADA-FOREX/:CANADA FX DEBT-Canadian dollar holds on to weekly gain as investors bet on December rate hike",
-   "tags": [
-    "Rates",
-    "FX"
-   ]
-  },
-  {
-   "title": "OPEC+ set to keep oil production targets steady: Report",
-   "link": "https://economictimes.indiatimes.com/markets/commodities/opec-set-to-keep-oil-production-targets-steady-report/articleshow/136232084.cms",
-   "source": "Economic Times – Markets",
-   "category": "India",
-   "published": "2026-11-27T18:46:42Z",
-   "summary": "OPEC+ is expected to maintain its production targets for Q1 2027, despite complexities arising from conflicting member production estimates and the ongoing Iran conflict. As the group reassesses its capacity data, some…",
-   "tags": [
-    "Oil"
-   ]
-  },
-  {
-   "title": "Copper sweeps higher as China offers stock market support",
-   "link": "https://economictimes.indiatimes.com/markets/commodities/copper-sweeps-higher-as-china-offers-stock-market-support/articleshow/136232015.cms",
-   "source": "Economic Times – Markets",
-   "category": "India",
-   "published": "2026-11-27T18:43:45Z",
-   "summary": "Copper prices experienced a notable increase after China's cabinet announced its support for the stock market, which positively impacted global equities. This rise follows a significant drop in copper prices earlier…",
-   "tags": []
-  },
-  {
-   "title": "Gold prices rise in India and China after hitting 15-month low as physical demand improves despite global rate concerns",
-   "link": "https://www.livemint.com/market/commodities/gold-prices-rise-in-india-and-china-after-hitting-15-month-low-as-physical-demand-improves-despite-global-rate-concerns-11795802897456.html",
-   "source": "Mint – Markets",
-   "category": "India",
-   "published": "2026-11-27T18:14:12Z",
-   "summary": "Gold pared gained on Friday while bullion remained on track. On the other hand, spot silver climbed 4.4% to $43.30 per ounce.",
-   "tags": [
-    "Gold"
    ]
   }
  ]
