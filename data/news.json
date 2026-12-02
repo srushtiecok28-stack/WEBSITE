@@ -1,7 +1,92 @@
 {
- "generated": "2026-12-02T20:00:52Z",
+ "generated": "2026-12-02T22:56:36Z",
  "errors": [],
  "items": [
+  {
+   "title": "'I'm on a low income. This economy's like a bin fire'",
+   "link": "https://www.bbc.co.uk/news/articles/cqx2elgnjyr0o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "category": "Global",
+   "published": "2026-12-02T22:48:25Z",
+   "summary": "Scots on a range of incomes talk about their finances and how the Scottish Budget affects them.",
+   "tags": []
+  },
+  {
+   "title": "Decision on Rosebank oil field likely to be pushed into next year",
+   "link": "https://www.bbc.co.uk/news/articles/ck7823xn27q9o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "category": "Global",
+   "published": "2026-12-02T22:37:03Z",
+   "summary": "The debate over whether to approve the oil field is proving to be highly divisive among Labour MPs.",
+   "tags": []
+  },
+  {
+   "title": "Bitcoin Struggles at $60,000 as Risk Rebound Bypasses Crypto",
+   "link": "https://www.livemint.com/market/bitcoin-struggles-at-60-000-as-risk-rebound-bypasses-crypto-11796249307093.html",
+   "source": "Mint – Markets",
+   "category": "India",
+   "published": "2026-12-02T22:08:26Z",
+   "summary": "Bitcoin struggled to hold above $60,000 on Wednesday, missing out on this week’s gains in stocks as crypto traders braced for further losses well into next year.",
+   "tags": [
+    "Equities"
+   ]
+  },
+  {
+   "title": "Government confirm 'historic' £1.7bn rail fleet deal",
+   "link": "https://www.bbc.co.uk/news/articles/c3vg2kq44gx1o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "category": "Global",
+   "published": "2026-12-02T22:00:36Z",
+   "summary": "Alstom is chosen to deliver the new fleet, which will be built at its base in Derby.",
+   "tags": []
+  },
+  {
+   "title": "Warren Buffett Invested Little in India, But Inspired Many",
+   "link": "https://www.livemint.com/market/warren-buffett-invested-little-in-india-but-inspired-many-11796247995396.html",
+   "source": "Mint – Markets",
+   "category": "India",
+   "published": "2026-12-02T21:46:34Z",
+   "summary": "Warren Buffett had little investment exposure to India, either personally or through his holding company, Berkshire Hathaway. But his philosophy had an outsized influence on a generation of Indian investors. Buffett…",
+   "tags": []
+  },
+  {
+   "title": "Ford recalls more than 700,000 cars due to potential carbon monoxide leaks",
+   "link": "https://www.bbc.co.uk/news/articles/cq98x906k86go?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "category": "Global",
+   "published": "2026-12-02T21:35:09Z",
+   "summary": "Ford said owners \"can continue to drive their vehicles\" however urged people to stay alert for issues including the smell of exhaust fumes.",
+   "tags": []
+  },
+  {
+   "title": "Goldman Sees a Higher Bar for Risk-Taking Across Markets in 2027",
+   "link": "https://www.livemint.com/market/goldman-sees-a-higher-bar-for-risk-taking-across-markets-in-2027-11796245694334.html",
+   "source": "Mint – Markets",
+   "category": "India",
+   "published": "2026-12-02T21:08:13Z",
+   "summary": "Goldman Sachs Asset Management sees a higher threshold for taking risk across Wall Street in 2027, with the returns available on cash and government bonds raising the stakes for investors in everything from artificial…",
+   "tags": []
+  },
+  {
+   "title": "London cocoa climbs to one-month high, while sugar falls",
+   "link": "https://www.livemint.com/market/london-cocoa-climbs-to-one-month-high-while-sugar-falls-11796243597462.html",
+   "source": "Mint – Markets",
+   "category": "India",
+   "published": "2026-12-02T20:33:16Z",
+   "summary": "GLOBAL-SOFTS/ (UPDATE 2):SOFTS-London cocoa climbs to one-month high, while sugar falls",
+   "tags": []
+  },
+  {
+   "title": "SpaceX, Anthropic Mega IPOs Usher in Rise of Retail Investors",
+   "link": "https://www.livemint.com/market/spacex-anthropic-mega-ipos-usher-in-rise-of-retail-investors-11796241562592.html",
+   "source": "Mint – Markets",
+   "category": "India",
+   "published": "2026-12-02T19:59:22Z",
+   "summary": "International and retail investors carried a massive year for initial public offerings, and will continue to underpin equity capital markets going forward, according to Evercore Inc.’s Kristen Grippi.",
+   "tags": [
+    "Equities"
+   ]
+  },
   {
    "title": "Gold gains as soft US jobs data eases higher-for-longer rates outlook",
    "link": "https://www.livemint.com/market/gold-gains-as-soft-us-jobs-data-eases-higher-for-longer-rates-outlook-11796239720859.html",
@@ -67,15 +152,6 @@
    "category": "India",
    "published": "2026-12-02T17:12:45Z",
    "summary": "Artificial intelligence, space-tech, defence-tech, semiconductors, climate-tech, and advanced manufacturing will be key focus areas for growth for the New Economy Group, which has a mandate to rope in over 1,200,…",
-   "tags": []
-  },
-  {
-   "title": "Decision on Rosebank oil field likely to be pushed into next year",
-   "link": "https://www.bbc.co.uk/news/articles/ck7823xn27q9o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "category": "Global",
-   "published": "2026-12-02T17:11:36Z",
-   "summary": "The debate over whether to approve the oil field is proving to be highly divisive among Labour MPs.",
    "tags": []
   },
   {
@@ -268,7 +344,7 @@
    "tags": []
   },
   {
-   "title": "Nasdaq falls as AI recovery pauses; healthcare supports broader market: Stock Market Live Updates",
+   "title": "US stocks end lower as AI-linked shares retreat: Stock Market Highlights",
    "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/stock-market-live-updates-dow-jones-nasdaq-sp-500-ai-stocks-amd-nvidia-anthropic-marvell-micron-warren-buffett-berkshire-hathaway-brent-crude-inflation-fed-rate-hike-treasury-yield-news-2nd-december-2026/liveblog/136377553.cms",
    "source": "Economic Times – Markets",
    "category": "India",
@@ -3955,94 +4031,6 @@
    "published": "2026-11-30T04:35:05Z",
    "summary": "",
    "tags": []
-  },
-  {
-   "title": "Trident among 7 stocks showing RSI trending up",
-   "link": "https://economictimes.indiatimes.com/markets/stocks/news/trident-among-7-stocks-showing-rsi-trending-up/slideshow/136281810.cms",
-   "source": "Economic Times – Markets",
-   "category": "India",
-   "published": "2026-11-30T04:28:03Z",
-   "summary": "Seven Nifty500 stocks that gained over 4% on November 30 featured in StockEdge’s RSI Trending Up scan, with their Relative Strength Index (RSI) crossing above 50 from below, indicating strengthening price momentum.",
-   "tags": [
-    "Equities"
-   ]
-  },
-  {
-   "title": "Gold, silver futures slip on MCX. Check key levels, estimates: Gold Silver Rates Live Updates",
-   "link": "https://economictimes.indiatimes.com/markets/stocks/live-blog/live-updates-gold-rate-today-30th-november-24k-22k-20k-18-carat-mcx-gold-silver-price-in-delhi-hyderabad-chennai-bengaluru-citywise-title/liveblog/136281557.cms",
-   "source": "Economic Times – Markets",
-   "category": "India",
-   "published": "2026-11-30T04:26:54Z",
-   "summary": "",
-   "tags": [
-    "Gold"
-   ]
-  },
-  {
-   "title": "Balrampur Chini Mills among 6 stocks showing White Marubozu pattern",
-   "link": "https://economictimes.indiatimes.com/markets/stocks/news/balrampur-chini-mills-among-6-stocks-showing-white-marubozu-pattern/slideshow/136281648.cms",
-   "source": "Economic Times – Markets",
-   "category": "India",
-   "published": "2026-11-30T04:22:32Z",
-   "summary": "Six Nifty500 stocks featured in StockEdge’s White Marubozu bullish scanner on November 30, signalling strong buying momentum during the trading session.",
-   "tags": [
-    "Equities"
-   ]
-  },
-  {
-   "title": "Paytm among 8 stocks that close more than 1.5% below VWAP",
-   "link": "https://economictimes.indiatimes.com/markets/stocks/news/paytm-among-8-stocks-that-close-more-than-1-5-below-vwap/slideshow/136281643.cms",
-   "source": "Economic Times – Markets",
-   "category": "India",
-   "published": "2026-11-30T04:21:18Z",
-   "summary": "Eight Nifty 500 stocks, including Paytm, Godrej Properties and Oberoi Realty, close more than 1.5% below their respective volume-weighted average prices (VWAPs) on November 27, according to StockEdge data. The technical…",
-   "tags": [
-    "Equities"
-   ]
-  },
-  {
-   "title": "Gold, silver rates today: 50 bps or 25 bps — how may US Fed rate hike impact MCX gold, silver prices in India? Explained",
-   "link": "https://www.livemint.com/market/commodities/gold-silver-rates-today-50-bps-or-25-bps-how-may-us-fed-rate-hike-impact-mcx-gold-silver-prices-in-india-explained-11796009288967.html",
-   "source": "Mint – Markets",
-   "category": "India",
-   "published": "2026-11-30T04:10:52Z",
-   "summary": "Gold, silver rates today: Market experts are convinced about a US Fed rate hike in the upcoming US Fed meeting, but they are split on a 25 bps or 50 bps rate hike",
-   "tags": [
-    "Rates"
-   ]
-  },
-  {
-   "title": "FIIs pare stakes in 18 smallcaps for 4 straight quarters, but shares soar up to 98% in 6 months. Here are the chart toppers",
-   "link": "https://economictimes.indiatimes.com/markets/stocks/news/fiis-pare-stakes-in-18-smallcaps-for-4-straight-quarters-but-shares-soar-up-to-98-in-6-months-here-are-the-chart-toppers/slideshow/136280872.cms",
-   "source": "Economic Times – Markets",
-   "category": "India",
-   "published": "2026-11-30T03:42:58Z",
-   "summary": "In the Nifty Smallcap 250 universe, FIIs trimmed their stakes in around 18 companies with market capitalisations above Rs 20,000 crore for four consecutive quarters. Yet, these stocks gained as much as 98% over the past…",
-   "tags": [
-    "Equities"
-   ]
-  },
-  {
-   "title": "Negative breakout: These 7 stocks close below their 200 DMAs",
-   "link": "https://economictimes.indiatimes.com/markets/stocks/news/negative-breakout-these-7-stocks-close-below-their-200-dmas/slideshow/136280563.cms",
-   "source": "Economic Times – Markets",
-   "category": "India",
-   "published": "2026-11-30T03:26:24Z",
-   "summary": "Seven Nifty 500 stocks, including Adani Energy Solutions, Infosys and Tata Motors, close below their respective 200-day moving averages on November 27, according to StockEdge data. The technical development signals…",
-   "tags": [
-    "Equities"
-   ]
-  },
-  {
-   "title": "Time to buy gold or bet on silver’s recovery as Gold-Silver ratio crosses 80 amid crash and rebound? What does it signal",
-   "link": "https://www.livemint.com/market/commodities/time-to-buy-gold-or-bet-on-silver-s-recovery-as-gold-silver-ratio-crosses-80-amid-crash-and-rebound-what-does-it-signal-11796005856035.html",
-   "source": "Mint – Markets",
-   "category": "India",
-   "published": "2026-11-30T03:23:24Z",
-   "summary": "The gold-silver ratio has risen above 80 after silver’s sharper fall, renewing debate over whether the metal is undervalued. Analysts say silver could outperform if the gap narrows, but the ratio is not a buy signal.…",
-   "tags": [
-    "Gold"
-   ]
   }
  ]
 }
