@@ -1,7 +1,187 @@
 {
- "generated": "2026-12-01T22:49:50Z",
- "errors": [],
+ "generated": "2026-12-02T02:17:00Z",
+ "errors": [
+  "Federal Reserve: HTTPError"
+ ],
  "items": [
+  {
+   "title": "World remembers Warren Buffett after his death at 96",
+   "link": "https://www.thehindu.com/business/warren-buffet-death-tributes-pour-in-on-december-2-2026/article71767670.ece",
+   "source": "The Hindu – Business",
+   "category": "India",
+   "published": "2026-12-02T02:07:56Z",
+   "summary": "Shortly after his company announced his passing, the internet was flooded with tributes from business titans who expressed deep respect for Buffett's unmatched business acumen",
+   "tags": []
+  },
+  {
+   "title": "Dec opens with a correction, some lock in Nov gains",
+   "link": "https://economictimes.indiatimes.com/markets/stocks/news/dec-opens-with-a-correction-some-lock-in-nov-gains/articleshow/136354261.cms",
+   "source": "Economic Times – Markets",
+   "category": "India",
+   "published": "2026-12-02T02:02:11Z",
+   "summary": "On Tuesday, Indian stock markets took a dip, with both the NSE Nifty 50 and BSE Sensex ending lower. Investors reacted by reducing their stakes in interest-sensitive sectors such as auto, banking, and real estate. The…",
+   "tags": [
+    "Equities"
+   ]
+  },
+  {
+   "title": "Buffett's big bet on Japan trading companies helped launch world-beating Nikkei rally",
+   "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/buffetts-big-bet-on-japan-trading-companies-helped-launch-world-beating-nikkei-rally/articleshow/136354239.cms",
+   "source": "Economic Times – Markets",
+   "category": "India",
+   "published": "2026-12-02T01:53:05Z",
+   "summary": "Over the years, Warren Buffett's calculated investments in Japan's premier trading companies have led to notable surges in their stock prices. His foresight in anticipating a shift from deflation to inflation in Japan’s…",
+   "tags": [
+    "Inflation"
+   ]
+  },
+  {
+   "title": "Gold edges lower as dollar firms, focus shifts to US jobs data",
+   "link": "https://economictimes.indiatimes.com/markets/commodities/news/gold-edges-lower-as-dollar-firms-focus-shifts-to-us-jobs-data/articleshow/136354117.cms",
+   "source": "Economic Times – Markets",
+   "category": "India",
+   "published": "2026-12-02T01:45:20Z",
+   "summary": "Gold prices saw a decline as the dollar gained strength, dampening demand for metals that do not yield returns. The anticipation of a potential interest rate hike in the US next week further added pressure on gold…",
+   "tags": [
+    "Rates",
+    "FX",
+    "Gold"
+   ]
+  },
+  {
+   "title": "\"Even oracles are mortal\": investors celebrate Buffett's legacy",
+   "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/even-oracles-are-mortal-investors-celebrate-buffetts-legacy/articleshow/136354001.cms",
+   "source": "Economic Times – Markets",
+   "category": "India",
+   "published": "2026-12-02T01:42:43Z",
+   "summary": "Warren Buffett, the influential investor and Oracle of Omaha, has passed away at 96. His legacy is celebrated by numerous leaders and investors who recognized his commitment to simplifying the investment process for…",
+   "tags": []
+  },
+  {
+   "title": "Dollar rises for fourth day on data, oil prices jump",
+   "link": "https://economictimes.indiatimes.com/markets/forex/forex-news/dollar-rises-for-fourth-day-on-data-oil-prices-jump/articleshow/136354065.cms",
+   "source": "Economic Times – Markets",
+   "category": "India",
+   "published": "2026-12-02T01:41:37Z",
+   "summary": "The US dollar is climbing thanks to strong economic indicators and an uptick in oil prices. Job openings have surged, indicating robust demand in the labor market, which impacts Federal Reserve strategies. Meanwhile,…",
+   "tags": [
+    "FX",
+    "Oil",
+    "Fed"
+   ]
+  },
+  {
+   "title": "Data Patterns, Axis Bank, JSW Steel shares: Top 3 stocks to buy; check ratings, target price, stop loss by Jay Thakkar",
+   "link": "https://www.livemint.com/market/stock-market-news/data-patterns-axis-bank-jsw-steel-shares-top-3-stocks-to-buy-check-ratings-target-price-stop-loss-by-jay-thakkar-11796173726609.html",
+   "source": "Mint – Markets",
+   "category": "India",
+   "published": "2026-12-02T01:30:02Z",
+   "summary": "Indian equities are set for a sharply lower open, with Gift Nifty signaling a gap down after Sensex and Nifty fell Tuesday. Analyst Jay Thakkar recommends buying Data Patterns, Axis Bank and JSW Steel futures, while…",
+   "tags": [
+    "Equities"
+   ]
+  },
+  {
+   "title": "Global Market Today: Asian equities advance on AI rally, yen weakens",
+   "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/global-market-today-asian-equities-advance-on-ai-rally-yen-weakens/articleshow/136353633.cms",
+   "source": "Economic Times – Markets",
+   "category": "India",
+   "published": "2026-12-02T01:20:59Z",
+   "summary": "The advance in Asia followed a series of corporate announcements from Nvidia Corp. to OpenAI that bolstered confidence in the technology sector, sending a US gauge of semiconductor shares up 4.7%. Nvidia rose 2.7% as…",
+   "tags": [
+    "FX",
+    "Equities"
+   ]
+  },
+  {
+   "title": "Warren Buffett: Key milestones in the life of the billionaire investor",
+   "link": "https://www.bbc.co.uk/news/videos/cj20qgwxv429o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "category": "Global",
+   "published": "2026-12-02T01:10:22Z",
+   "summary": "The US magnate and philanthropist died aged 96 after a decades-long investing and business career that made him one of the wealthiest people on the planet.",
+   "tags": []
+  },
+  {
+   "title": "Stock market outlook today,2 Dec:Sensex, Nifty prediction-DJIA, S&P, NASDAQ, GIFT Nifty, Kospi, Nikkei, Taiwan cues",
+   "link": "https://www.livemint.com/market/stock-market-news/stock-market-outlook-today-2-dec-sensex-nifty-prediction-djia-s-p-nasdaq-gift-nifty-kospi-nikkei-taiwan-cues-11796171606112.html",
+   "source": "Mint – Markets",
+   "category": "India",
+   "published": "2026-12-02T01:03:48Z",
+   "summary": "Indian markets were expected to open lower on Wednesday after Sensex and Nifty fell on Tuesday amid profit-taking and concerns about a possible RBI rate hike. Gift Nifty signalled a gap-down start, while analysts…",
+   "tags": [
+    "Rates",
+    "Equities",
+    "RBI"
+   ]
+  },
+  {
+   "title": "'Rule No. 1: Never lose money': 15 Warren Buffett aphorisms on business, investing and life",
+   "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/rule-no-1-never-lose-money-15-warren-buffett-aphorisms-on-business-investing-and-life/articleshow/136353406.cms",
+   "source": "Economic Times – Markets",
+   "category": "India",
+   "published": "2026-12-02T01:03:35Z",
+   "summary": "Warren Buffett, the longtime chairman and chief executive of conglomerate Berkshire Hathaway, was renowned for capturing his philosophy in a few choice words.",
+   "tags": []
+  },
+  {
+   "title": "Could hackers take control of your car?",
+   "link": "https://www.bbc.co.uk/news/articles/cm98x37pn9z2o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "category": "Global",
+   "published": "2026-12-02T00:49:42Z",
+   "summary": "Automotive security experts warn that cars are increasingly likely to be attacked by hackers.",
+   "tags": []
+  },
+  {
+   "title": "Warren Buffett: Billionaire investor with simple tastes",
+   "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/warren-buffett-billionaire-investor-with-simple-tastes/articleshow/136353155.cms",
+   "source": "Economic Times – Markets",
+   "category": "India",
+   "published": "2026-12-02T00:43:35Z",
+   "summary": "Admired for his investing prowess and a taste for the simple things in life rather than luxury, billionaire Warren Buffett won public affection even as he amassed a fortune for the ages -- riches that the \"Oracle of…",
+   "tags": []
+  },
+  {
+   "title": "Raja Venkatraman recommends three stocks for 2 December",
+   "link": "https://www.livemint.com/market/stock-market-news/raja-venkatraman-recommends-three-stocks-for-2-december-11796141912168.html",
+   "source": "Mint – Markets",
+   "category": "India",
+   "published": "2026-12-02T00:30:36Z",
+   "summary": "Market expert Raja Venkatraman shares his top stock picks for 2 December. Here’s his technical outlook and trade strategy.",
+   "tags": [
+    "Equities"
+   ]
+  },
+  {
+   "title": "Stock recommendations for 2 December from MarketSmith India",
+   "link": "https://www.livemint.com/market/stock-market-news/stock-recommendations-for-2-december-from-marketsmith-india-11796139661565.html",
+   "source": "Mint – Markets",
+   "category": "India",
+   "published": "2026-12-02T00:30:16Z",
+   "summary": "MarketSmith India reveals its top stock recommendations for today, 2 December. Get expert insights into the best-performing stocks to guide your investment decisions.",
+   "tags": [
+    "Equities"
+   ]
+  },
+  {
+   "title": "Warren Buffett: 'The world's greatest investor' who pledged to give his fortune away",
+   "link": "https://www.bbc.co.uk/news/articles/cjqqwk5j03ko?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "category": "Global",
+   "published": "2026-12-02T00:09:36Z",
+   "summary": "The US philanthropist nicknamed the \"Sage of Omaha\" urged fellow billionaires to donate large parts of their wealth.",
+   "tags": []
+  },
+  {
+   "title": "Warren Buffett, investing titan who appealed to the masses, dies at 96",
+   "link": "https://www.thehindu.com/business/warren-buffett-passes-away-at-96-berkshire-hathaway/article71766969.ece",
+   "source": "The Hindu – Business",
+   "category": "India",
+   "published": "2026-12-01T23:33:58Z",
+   "summary": "The ‘Oracle of Omaha’ transformed Berkshire Hathaway from a struggling textile maker into a more than $1 trillion colossus owning close to 200 businesses; In 2011, he was awarded the Presidential Medal of Freedom, the…",
+   "tags": []
+  },
   {
    "title": "Discount retailer Poundstretcher up for sale, boss tells staff",
    "link": "https://www.bbc.co.uk/news/articles/c5kg7drm3gv0o?at_medium=RSS&at_campaign=rss",
@@ -3895,187 +4075,6 @@
     "Inflation",
     "Rates",
     "RBI"
-   ]
-  },
-  {
-   "title": "Suzlon Energy shares: Down 36% in 6 months! Will it rebound after winning wind repowering project from Tata Group?",
-   "link": "https://www.livemint.com/market/stock-market-news/suzlon-energy-shares-down-36-in-6-months-will-it-rebound-after-winning-wind-repowering-project-from-tata-group-11795841310470.html",
-   "source": "Mint – Markets",
-   "category": "India",
-   "published": "2026-11-28T05:44:46Z",
-   "summary": "Suzlon Energy share price has slipped from around ₹57 to ₹36.38 per share on the NSE in six months, logging 36% dip in this period",
-   "tags": [
-    "Equities"
-   ]
-  },
-  {
-   "title": "Global fashion brands shift orders from Bangladesh to India amid unrest",
-   "link": "https://www.thehindu.com/business/global-fashion-brands-shift-orders-from-bangladesh-to-india-amid-unrest/article71752292.ece",
-   "source": "The Hindu – Business",
-   "category": "India",
-   "published": "2026-11-28T05:19:35Z",
-   "summary": "Between November 1 and 18, brands diverted about $254 million worth ⁠of orders from Bangladesh, with most moving to neighbouring India, the owners said",
-   "tags": []
-  },
-  {
-   "title": "From war premium to demand concerns: What is driving the sharp fall in crude oil prices?",
-   "link": "https://economictimes.indiatimes.com/markets/commodities/news/from-war-premium-to-demand-concerns-what-is-driving-the-sharp-fall-in-crude-oil-prices/articleshow/136238953.cms",
-   "source": "Economic Times – Markets",
-   "category": "India",
-   "published": "2026-11-28T05:05:56Z",
-   "summary": "Crude oil prices have fallen sharply from their September highs as geopolitical risk premiums fade and concerns over oversupply and slowing demand take centre stage. Rising production from non-OPEC countries, resilient…",
-   "tags": [
-    "Oil"
-   ]
-  },
-  {
-   "title": "Defence stocks set for fresh rally? BEL, Solar Industries, HAL - Motilal Oswal names 3 shares to buy as big orders loom",
-   "link": "https://www.livemint.com/market/stock-market-news/defence-stocks-set-for-fresh-rally-bel-solar-industries-hal-motilal-oswal-names-3-shares-to-buy-as-big-orders-loom-11795769903953.html",
-   "source": "Mint – Markets",
-   "category": "India",
-   "published": "2026-11-28T05:00:46Z",
-   "summary": "Motilal Oswal remains positive on defence stocks, naming BEL, Solar Industries and HAL as preferred picks. It expects government spending, domestic manufacturing and large procurement programmes to support future orders…",
-   "tags": [
-    "Equities"
-   ]
-  },
-  {
-   "title": "Microcap winners: Greaves Cotton, Thomas Cook among 10 stocks with gains of up to 50%",
-   "link": "https://economictimes.indiatimes.com/markets/stocks/news/microcap-winners-greaves-cotton-thomas-cook-among-10-stocks-with-gains-of-up-to-50/slideshow/136238905.cms",
-   "source": "Economic Times – Markets",
-   "category": "India",
-   "published": "2026-11-28T04:51:49Z",
-   "summary": "Ten microcap stocks, led by Greaves Cotton, Thomas Cook India and Tanla Platforms, gained up to 50.21% over two months, outperforming the Nifty Microcap 250's broader decline.",
-   "tags": [
-    "Equities"
-   ]
-  },
-  {
-   "title": "Bombay High Court gives go-ahead for Tata Sons board meeting on November 30",
-   "link": "https://www.thehindu.com/business/bombay-high-court-gives-go-ahead-for-tata-sons-board-meeting-on-november-30/article71752235.ece",
-   "source": "The Hindu – Business",
-   "category": "India",
-   "published": "2026-11-28T04:47:49Z",
-   "summary": "The High Court says any outcome of the meeting would be subject to its final orders, declines any urgent relief on pleas challenging Chandrasekaran’s reappointment as executive chairman",
-   "tags": []
-  },
-  {
-   "title": "Multibagger defence stock to buy: 200% YTD returns! Why is share rising? Experts explain with 4 reasons | Target, SL",
-   "link": "https://www.livemint.com/market/stock-market-news/multibagger-defence-stock-to-buy-up-200-ytd-returns-why-is-share-rising-experts-explain-with-4-reasons-target-sl-11795836918691.html",
-   "source": "Mint – Markets",
-   "category": "India",
-   "published": "2026-11-28T04:18:23Z",
-   "summary": "Multibagger defence stock has risen from ₹425.60 to ₹1,278.80 per share in 2026, delivering 200% returns to its shareholders",
-   "tags": []
-  },
-  {
-   "title": "Upcoming stock split, bonus issue record dates next week, Nov 30-Dec 4: Tech Mahindra, Indus Finance, Interarch, Beeyu",
-   "link": "https://www.livemint.com/market/stock-market-news/upcoming-stock-split-bonus-issue-record-dates-next-week-nov-30-dec-4-tech-mahindra-indus-finance-interarch-beeyu-11795837936736.html",
-   "source": "Mint – Markets",
-   "category": "India",
-   "published": "2026-11-28T04:12:49Z",
-   "summary": "Investors will track several corporate actions from November 30 to December 4: Tech Mahindra’s 1:1 bonus issue, Indus Finance’s 5:9 bonus issue, Interarch Building Solutions’ 1:5 stock split and Beeyu Overseas’ capital…",
-   "tags": []
-  },
-  {
-   "title": "Gold pares gains as Fed hike risks linger, eyes first weekly rise in three weeks",
-   "link": "https://economictimes.indiatimes.com/markets/commodities/news/gold-pares-gains-as-fed-hike-risks-linger-eyes-first-weekly-rise-in-three-weeks/articleshow/136237788.cms",
-   "source": "Economic Times – Markets",
-   "category": "India",
-   "published": "2026-11-28T03:52:36Z",
-   "summary": "Gold prices saw a notable uptick as investors seized the opportunity for bargain purchases, despite a robust US dollar and escalating yields causing some hesitance. After reaching a 15-month low recently, spot gold has…",
-   "tags": [
-    "FX",
-    "Gold"
-   ]
-  },
-  {
-   "title": "Dollar set for weekly gain as risk appetite returns",
-   "link": "https://economictimes.indiatimes.com/markets/forex/forex-news/dollar-set-for-weekly-gain-as-risk-appetite-returns/articleshow/136237831.cms",
-   "source": "Economic Times – Markets",
-   "category": "India",
-   "published": "2026-11-28T03:51:52Z",
-   "summary": "The Australian dollar and other risk-sensitive currencies strengthened on Friday, buoyed by a positive shift in market sentiment. The US dollar also noted slight gains for the week amid ongoing volatility in equity…",
-   "tags": [
-    "FX",
-    "Equities"
-   ]
-  },
-  {
-   "title": "European shares log strong weekly gains; markets await Spanish election",
-   "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/european-shares-log-strong-weekly-gains-markets-await-spanish-election/articleshow/136237685.cms",
-   "source": "Economic Times – Markets",
-   "category": "India",
-   "published": "2026-11-28T03:48:20Z",
-   "summary": "Investors in Europe are feeling optimistic as the benchmark share index climbs to a one-week high, with the pan-European STOXX 600 index up 1% after earlier losses. All eyes are now on Spain's upcoming snap election,…",
-   "tags": [
-    "FX",
-    "Equities"
-   ]
-  },
-  {
-   "title": "Best 3 stocks to buy: Manappuram Finance, BEL, SBI Life by Sumeet Bagadia | Targets, stoploss, Nifty, Bank Nifty outlook",
-   "link": "https://www.livemint.com/market/stock-market-news/best-3-stocks-to-buy-manappuram-finance-bel-sbi-life-by-sumeet-bagadia-targets-stoploss-nifty-bank-nifty-outlook-11795833212780.html",
-   "source": "Mint – Markets",
-   "category": "India",
-   "published": "2026-11-28T03:18:23Z",
-   "summary": "Stock market prediction: Despite the latest correction, the broader technical bias remains bullish, says Sumeet Bagadia of Choice Broking",
-   "tags": [
-    "Equities"
-   ]
-  },
-  {
-   "title": "Bitcoin slips back below $60,000, missing out on Wall Street rally from Thanksgiving break",
-   "link": "https://www.livemint.com/market/cryptocurrency/bitcoin-slips-back-below-60-000-missing-out-on-wall-street-rally-from-thanksgiving-break-11795829583101.html",
-   "source": "Mint – Markets",
-   "category": "India",
-   "published": "2026-11-28T01:45:41Z",
-   "summary": "The divergence was particularly notable given that Bitcoin had advanced alongside US equity futures earlier in the day",
-   "tags": [
-    "Equities"
-   ]
-  },
-  {
-   "title": "'I don't know what I'd do without it': Why shoppers and staff fear losing Poundland",
-   "link": "https://www.bbc.co.uk/news/articles/c65y1l9j7j9ko?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "category": "Global",
-   "published": "2026-11-28T01:12:28Z",
-   "summary": "With baskets loaded full of bargains, fans of the much-loved chain tell the BBC the high street doesn't need more empty shops.",
-   "tags": []
-  },
-  {
-   "title": "Five Indian stocks with critical ties to Nvidia's AI ecosystem",
-   "link": "https://www.livemint.com/market/stock-market-news/five-indian-stocks-with-critical-ties-to-nvidias-ai-ecosystem-11795782232160.html",
-   "source": "Mint – Markets",
-   "category": "India",
-   "published": "2026-11-28T00:31:02Z",
-   "summary": "Looking for Indian stocks linked to Nvidia? Here are five companies with exposure to Nvidia's AI ecosystem.",
-   "tags": [
-    "Equities"
-   ]
-  },
-  {
-   "title": "Best 3 stocks to buy under ₹200: NCC, Geojit Financial, Patel Engineering shares by Mehul Kothari of Anand Rathi",
-   "link": "https://www.livemint.com/market/stock-market-news/best-3-stocks-to-buy-under-rs-200-ncc-geojit-financial-patel-engineering-shares-by-mehul-kothari-of-anand-rathi-11795777963069.html",
-   "source": "Mint – Markets",
-   "category": "India",
-   "published": "2026-11-27T23:52:41Z",
-   "summary": "Stock market prediction: Mehul Kothari of Anand Rathi has recommended investors to remain cautious until the ongoing correction runs its course",
-   "tags": [
-    "Equities"
-   ]
-  },
-  {
-   "title": "Dollar Rises Toward Best Monthly Streak Since 2024 on AI Risk",
-   "link": "https://www.livemint.com/market/dollar-rises-toward-best-monthly-streak-since-2024-on-ai-risk-11795814323879.html",
-   "source": "Mint – Markets",
-   "category": "India",
-   "published": "2026-11-27T21:18:43Z",
-   "summary": "The dollar climbed toward its longest monthly winning streak in two years as a rupture in the artificial intelligence trade and rising interest rates spur demand for safe-haven assets.",
-   "tags": [
-    "Rates",
-    "FX"
    ]
   }
  ]
