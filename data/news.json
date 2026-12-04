@@ -1,7 +1,129 @@
 {
- "generated": "2026-12-04T19:16:04Z",
+ "generated": "2026-12-04T21:58:30Z",
  "errors": [],
  "items": [
+  {
+   "title": "Federal Reserve Board announces approval of application by First Bancorp",
+   "link": "https://www.federalreserve.gov/newsevents/pressreleases/orders20261204a.htm",
+   "source": "Federal Reserve",
+   "category": "Central banks",
+   "published": "2026-12-04T21:30:00Z",
+   "summary": "Federal Reserve Board announces approval of application by First Bancorp",
+   "tags": [
+    "Fed"
+   ]
+  },
+  {
+   "title": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
+   "link": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "category": "Global",
+   "published": "2026-12-04T21:14:42Z",
+   "summary": "Several key issues in the tech and AI were weighing on investors, driving down key AI shares and broader US markets.",
+   "tags": [
+    "Equities"
+   ]
+  },
+  {
+   "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
+   "link": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "category": "Global",
+   "published": "2026-12-04T21:13:36Z",
+   "summary": "The US president called chips \"the most powerful weapon in the world\" and said Huang must be protected.",
+   "tags": []
+  },
+  {
+   "title": "Chancellor confirms £1.2bn miners' pension cash move",
+   "link": "https://www.bbc.co.uk/news/articles/cm4gnvnw4890o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "category": "Global",
+   "published": "2026-12-04T20:51:29Z",
+   "summary": "Michelle Welsh, Sherwood Forest MP, describes it as \"the last hurdle we needed to overcome\".",
+   "tags": []
+  },
+  {
+   "title": "Crypto rout unlikely to fuel unwind of stablecoin Treasury holdings",
+   "link": "https://economictimes.indiatimes.com/markets/cryptocurrency/crypto-news/crypto-rout-unlikely-to-fuel-unwind-of-stablecoin-treasury-holdings/articleshow/136465364.cms",
+   "source": "Economic Times – Markets",
+   "category": "India",
+   "published": "2026-12-04T20:45:00Z",
+   "summary": "This week saw a notable selloff in cryptocurrencies, raising alarms regarding the demand for stablecoins in Treasury bills. Analysts assert that the Treasury market is capable of absorbing a gradual withdrawal from the…",
+   "tags": [
+    "RBI"
+   ]
+  },
+  {
+   "title": "Carl Icahn's firm hits record low after report bondholders hire advisers amid debt selloff",
+   "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/carl-icahns-firm-hits-record-low-after-report-bondholders-hire-advisers-amid-debt-selloff/articleshow/136465313.cms",
+   "source": "Economic Times – Markets",
+   "category": "India",
+   "published": "2026-12-04T20:40:36Z",
+   "summary": "Icahn Enterprises is facing troubled waters as its share value plummets to a historic low. In response, bondholders are seeking legal counsel and exploring collaborative strategies to tackle the firm’s considerable…",
+   "tags": []
+  },
+  {
+   "title": "Oracle's five-year CDS widens to new peak, bond yield hits record high",
+   "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/oracles-five-year-cds-widens-to-new-peak-bond-yield-hits-record-high/articleshow/136465251.cms",
+   "source": "Economic Times – Markets",
+   "category": "India",
+   "published": "2026-12-04T20:23:42Z",
+   "summary": "Oracle's credit default swap experienced a notable surge amid reports indicating OpenAI fell short of revenue targets by nearly 20 percent. This development pushed the yield on Oracle's bonds to unprecedented levels,…",
+   "tags": []
+  },
+  {
+   "title": "Bitcoin’s Rout Rattles Crypto’s Pioneers and Wall Street Buyers",
+   "link": "https://www.livemint.com/market/bitcoins-rout-rattles-crypto-s-pioneers-and-wall-street-buyers-11796415795592.html",
+   "source": "Mint – Markets",
+   "category": "India",
+   "published": "2026-12-04T20:23:15Z",
+   "summary": "Bitcoin’s rout is leaving a mark on two very different constituencies that helped turn the cryptocurrency into a trillion-dollar asset: longtime holders who have weathered successive boom-and-bust cycles and the newer…",
+   "tags": [
+    "FX"
+   ]
+  },
+  {
+   "title": "Dollar drops after jobs report but set for weekly gain",
+   "link": "https://www.livemint.com/market/dollar-drops-after-jobs-report-but-set-for-weekly-gain-11796413888411.html",
+   "source": "Mint – Markets",
+   "category": "India",
+   "published": "2026-12-04T19:51:27Z",
+   "summary": "GLOBAL-FOREX/ (UPDATE 5, GRAPHICS):FOREX-Dollar drops after jobs report but set for weekly gain",
+   "tags": [
+    "FX"
+   ]
+  },
+  {
+   "title": "Oil falls after US employment declines, crude inventories build",
+   "link": "https://www.livemint.com/market/oil-falls-after-us-employment-declines-crude-inventories-build-11796412789256.html",
+   "source": "Mint – Markets",
+   "category": "India",
+   "published": "2026-12-04T19:33:08Z",
+   "summary": "GLOBAL-OIL:Oil falls after US employment declines, crude inventories build",
+   "tags": [
+    "Oil"
+   ]
+  },
+  {
+   "title": "State pension and child maintenance sites back online after cyber-attack",
+   "link": "https://www.bbc.co.uk/news/articles/c64gnrgdxex7o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "category": "Global",
+   "published": "2026-12-04T19:29:18Z",
+   "summary": "Millions were affected by services being pulled offline, with officials slowly restoring systems.",
+   "tags": []
+  },
+  {
+   "title": "Gold heads for second weekly gain as weak US jobs data eases higher-rate worries",
+   "link": "https://www.livemint.com/market/gold-heads-for-second-weekly-gain-as-weak-us-jobs-data-eases-higher-rate-worries-11796412291381.html",
+   "source": "Mint – Markets",
+   "category": "India",
+   "published": "2026-12-04T19:24:50Z",
+   "summary": "GLOBAL-PRECIOUS:Gold heads for second weekly gain as weak US jobs data eases higher-rate worries",
+   "tags": [
+    "Gold"
+   ]
+  },
   {
    "title": "The case for a better bargain on AI investments in India",
    "link": "https://www.thehindu.com/opinion/op-ed/the-case-for-a-better-bargain-on-ai-investments-in-india/article71778344.ece",
@@ -10,17 +132,6 @@
    "published": "2026-12-04T18:42:59Z",
    "summary": "India could become a major global computing hub, but the value it retains will depend on the cost in power, water and public support",
    "tags": []
-  },
-  {
-   "title": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
-   "link": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "category": "Global",
-   "published": "2026-12-04T18:33:59Z",
-   "summary": "Several key issues in the tech and AI were weighing on investors, driving down key AI shares and broader US markets.",
-   "tags": [
-    "Equities"
-   ]
   },
   {
    "title": "Nvidia, AMD, Broadcom, Intel shares tumble up to 14%: Why are AI chip stocks sinking again?",
@@ -309,15 +420,13 @@
    ]
   },
   {
-   "title": "Bitcoin drops below $50,000 for first time since 2024; US stocks tumble: Stock Market Live Updates",
+   "title": "US market records sharp drop as Nvidia sparks fresh AI worries: Stock Market Highlights",
    "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/stock-market-live-updates-dow-jones-nasdaq-sp-500-fed-rate-hike-coreweave-nebius-nvidia-sentinelone-openai-spacex-anthropic-meta-tesla-treasury-yield-news-4th-december-2026/liveblog/136455914.cms",
    "source": "Economic Times – Markets",
    "category": "India",
    "published": "2026-12-04T13:26:12Z",
    "summary": "",
-   "tags": [
-    "Equities"
-   ]
+   "tags": []
   },
   {
    "title": "Wall Street to launch all-night share trading",
@@ -3986,123 +4095,6 @@
    "published": "2026-12-02T04:24:28Z",
    "summary": "The Government of India's (GOI) share of the total value of companies listed on the NSE declined to 8.39% as of September 30, 2026, from 8.88% as of June 30, 2026.",
    "tags": [
-    "Equities"
-   ]
-  },
-  {
-   "title": "Axis Bank needs to outshine rivals to meet its high goals",
-   "link": "https://www.livemint.com/market/mark-to-market/axis-bank-medium-term-growth-targets-roe-nim-loan-growth-11796180504004.html",
-   "source": "Mint – Markets",
-   "category": "India",
-   "published": "2026-12-02T04:21:16Z",
-   "summary": "Axis Bank is targeting a 16-18% return on equity, but higher margins, faster deposit growth and resilient asset quality will be key to move ahead of peers.",
-   "tags": [
-    "Equities"
-   ]
-  },
-  {
-   "title": "APL Apollo share price jumps 5%, Tata Steel down 1% as deal revised: Should you buy the stocks to buy after the U-turn?",
-   "link": "https://www.livemint.com/market/stock-market-news/apl-apollo-share-price-jumps-5-tata-steel-down-1-as-deal-revised-should-you-buy-the-stocks-to-buy-after-the-uturn-11796184348367.html",
-   "source": "Mint – Markets",
-   "category": "India",
-   "published": "2026-12-02T04:16:45Z",
-   "summary": "Tata Steel has scrapped its proposed ₹28,000-crore acquisition of APL Apollo’s downstream businesses and reduced its planned promoter stake purchase, easing concerns about debt, dilution and returns. It will continue…",
-   "tags": [
-    "Equities"
-   ]
-  },
-  {
-   "title": "Swiggy among 4 Nifty500 stocks flashing RSI Trending Up signals",
-   "link": "https://economictimes.indiatimes.com/markets/stocks/news/swiggy-among-4-nifty500-stocks-flashing-rsi-trending-up-signals/slideshow/136357632.cms",
-   "source": "Economic Times – Markets",
-   "category": "India",
-   "published": "2026-12-02T03:50:55Z",
-   "summary": "The signal is triggered when a stock's RSI crosses above 50 from below, indicating strengthening price momentum. The Relative Strength Index (RSI) is a technical indicator widely used by traders to assess a stock's…",
-   "tags": [
-    "Equities"
-   ]
-  },
-  {
-   "title": "4 Nifty200 stocks show White Marubozu pattern",
-   "link": "https://economictimes.indiatimes.com/markets/stocks/news/4-nifty200-stocks-show-white-marubozu-pattern/slideshow/136357457.cms",
-   "source": "Economic Times – Markets",
-   "category": "India",
-   "published": "2026-12-02T03:45:04Z",
-   "summary": "Four Nifty200 stocks, including Kalyan Jewellers India, JSW Energy, Glenmark Pharmaceuticals and Page Industries, featured in StockEdge's White Marubozu bullish scanner on December 2. The candlestick pattern indicates…",
-   "tags": [
-    "Equities"
-   ]
-  },
-  {
-   "title": "Gold, silver gain up to 0.5% on MCX despite stronger US dollar, Red rate hike bets: Gold Silver Rates Live Updates",
-   "link": "https://economictimes.indiatimes.com/markets/stocks/live-blog/live-updates-gold-rate-today-2nd-december-24k-22k-20k-18-carat-mcx-gold-silver-price-in-delhi-hyderabad-chennai-bengaluru-citywise/liveblog/136356890.cms",
-   "source": "Economic Times – Markets",
-   "category": "India",
-   "published": "2026-12-02T03:34:37Z",
-   "summary": "",
-   "tags": [
-    "Rates",
-    "FX",
-    "Gold"
-   ]
-  },
-  {
-   "title": "FII and DII raise stake by up to 73% in this packaging stock: what's behind the move?",
-   "link": "https://www.livemint.com/market/stock-market-news/fii-and-dii-raise-stake-in-epl-packaging-company-india-11796119896486.html",
-   "source": "Mint – Markets",
-   "category": "India",
-   "published": "2026-12-02T03:30:21Z",
-   "summary": "FII and DII investors have increased their stake in this packaging stock. Explore the latest shareholding changes and the company's position in the packaging industry.",
-   "tags": []
-  },
-  {
-   "title": "Why is DeepSeek, the low-cost AI challenger that shunned outside investors, raising nearly $23 billion? | Explained",
-   "link": "https://www.thehindu.com/sci-tech/technology/why-is-deepseek-the-low-cost-ai-challenger-that-shunned-outside-investors-raising-nearly-23-billion-explained/article71766017.ece",
-   "source": "The Hindu – Business",
-   "category": "India",
-   "published": "2026-12-02T03:25:15Z",
-   "summary": "The Chinese AI company initially relied on its founder and his investment firm to finance its research. After resisting external funding, it has raised capital in two successive rounds. What changed?",
-   "tags": []
-  },
-  {
-   "title": "Warren Buffett’s biggest stock market bets: From Apple and Coca-Cola to IBM and Kraft Heinz",
-   "link": "https://www.livemint.com/market/stock-market-news/warren-buffett-s-biggest-stock-market-bets-from-apple-and-coca-cola-to-ibm-and-kraft-heinz-11796180116266.html",
-   "source": "Mint – Markets",
-   "category": "India",
-   "published": "2026-12-02T03:15:16Z",
-   "summary": "Warren Buffett, who died at 96, contrarian investments in companies including American Express, Coca-Cola and Apple. His warnings about the dot-com bubble and risky derivatives proved prescient, though setbacks at IBM,…",
-   "tags": []
-  },
-  {
-   "title": "Adani Ports SEZ Share Price Live Updates: Adani Ports SEZ Bonus Updates",
-   "link": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/adani-ports-special-economic-zone-ltd-share-price-today-live-02-dec-2026/liveblog/136356354.cms",
-   "source": "Economic Times – Markets",
-   "category": "India",
-   "published": "2026-12-02T03:06:45Z",
-   "summary": "",
-   "tags": []
-  },
-  {
-   "title": "Indian shares set for a muted start as higher crude, US yields weigh",
-   "link": "https://www.livemint.com/market/stock-market-news/indian-shares-set-for-a-muted-start-as-higher-crude-us-yields-weigh-11796180073814.html",
-   "source": "Mint – Markets",
-   "category": "India",
-   "published": "2026-12-02T02:56:00Z",
-   "summary": "The Nifty and Sensex lost 1% and 0.6% on Tuesday, after jumping nearly 14% each in November, buoyed by record foreign inflows, strong earnings and a global AI trade slowdown.",
-   "tags": [
-    "Oil",
-    "Equities"
-   ]
-  },
-  {
-   "title": "Top stocks to watch today: Tata Steel, APL Apollo Tubes, Emcure Pharma, Paytm, IDFC First Bank in focus on 2 December",
-   "link": "https://www.livemint.com/market/stock-market-news/top-stocks-to-watch-today-tata-steel-apl-apollo-tubes-emcure-pharma-paytm-idfc-first-bank-in-focus-on-2-december-11796177658478.html",
-   "source": "Mint – Markets",
-   "category": "India",
-   "published": "2026-12-02T02:45:05Z",
-   "summary": "Indian equities are set for a weak Wednesday open as crude oil nears $95 a barrel and Gift Nifty signals a gap down. The Sensex and Nifty fell in the previous session. Corporate updates include energy contracts,…",
-   "tags": [
-    "Oil",
     "Equities"
    ]
   }
