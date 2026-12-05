@@ -1,9 +1,168 @@
 {
- "generated": "2026-12-05T04:13:03Z",
+ "generated": "2026-12-05T07:21:51Z",
  "errors": [],
  "items": [
   {
-   "title": "Wall St Week Ahead: Fed interest rate outlook set to test US stocks' fragile rebound",
+   "title": "Thousands of toys on offer from £1 at charity sale",
+   "link": "https://www.bbc.co.uk/news/articles/cr8685y8q11qo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "category": "Global",
+   "published": "2026-12-05T07:16:33Z",
+   "summary": "Jacob's Well Appeal says it wants to help families who are struggling financially over Christmas.",
+   "tags": []
+  },
+  {
+   "title": "SEBI shares details of revised market framework: CAS, F&O trading hours, expiry-day settlement; check start date",
+   "link": "https://www.livemint.com/market/stock-market-news/sebi-shares-detail-of-revised-market-framework-cas-f-o-trading-hours-expiry-day-settlement-check-implementation-11796450997777.html",
+   "source": "Mint – Markets",
+   "category": "India",
+   "published": "2026-12-05T06:26:11Z",
+   "summary": "From December 7, SEBI will shorten the Closing Auction Session to 10 minutes and extend eligible stocks’ regular trading to 3:30 pm. Expiring stock and index derivatives will settle using the 3 pm–3:30 pm VWAP, while…",
+   "tags": [
+    "Equities"
+   ]
+  },
+  {
+   "title": "Weekly Winners! These 7 Nifty 500 stocks delivered double-digit returns of up to 24%",
+   "link": "https://economictimes.indiatimes.com/markets/stocks/news/weekly-winners-these-7-nifty-500-stocks-delivered-double-digit-returns-of-up-to-24/slideshow/136472869.cms",
+   "source": "Economic Times – Markets",
+   "category": "India",
+   "published": "2026-12-05T06:07:39Z",
+   "summary": "According to ACE Equities data, HEG Advanced Materials led the pack with a 23.62% surge, followed by International Gemological Institute and Cyient.",
+   "tags": [
+    "Equities"
+   ]
+  },
+  {
+   "title": "Natural gas remains range-bound despite seasonal demand surge",
+   "link": "https://economictimes.indiatimes.com/markets/commodities/news/natural-gas-remains-range-bound-despite-seasonal-demand-surge/articleshow/136472420.cms",
+   "source": "Economic Times – Markets",
+   "category": "India",
+   "published": "2026-12-05T06:02:27Z",
+   "summary": "At the same time, weather-driven demand fluctuations, geopolitical uncertainties affecting gas flows, and changing LNG trade dynamics have prevented a significant downside move. Market participants have closely…",
+   "tags": []
+  },
+  {
+   "title": "IREDA board approves up to ₹2,994 crore fundraising through QIP. What does it mean for PSU shares?",
+   "link": "https://www.livemint.com/market/stock-market-news/ireda-board-approves-up-to-rs-2-994-crore-fundraising-through-qip-what-does-it-mean-for-psu-shares-11796447353580.html",
+   "source": "Mint – Markets",
+   "category": "India",
+   "published": "2026-12-05T05:44:42Z",
+   "summary": "IREDA’s board approved raising up to ₹2,994 crore through a Qualified Institutions Placement, subject to shareholder and regulatory approvals. The proposal includes a cap of 3.76% on the post-issue dilution of the…",
+   "tags": [
+    "Equities"
+   ]
+  },
+  {
+   "title": "LG Electronics, Dr Lal PathLabs among 7 mid and small cap stocks Axis Securities is bullish on, with up to 31% upside. Do you own any?",
+   "link": "https://economictimes.indiatimes.com/markets/stocks/news/lg-electronics-dr-lal-pathlabs-among-7-mid-and-small-cap-stocks-axis-securities-is-bullish-on-with-up-to-31-upside-do-you-own-any/slideshow/136472185.cms",
+   "source": "Economic Times – Markets",
+   "category": "India",
+   "published": "2026-12-05T05:29:46Z",
+   "summary": "The brokerage favours a selective approach, with a preference for stocks offering strong earnings visibility. Here are the seven mid and small cap stocks Axis is bullish on.",
+   "tags": [
+    "Equities"
+   ]
+  },
+  {
+   "title": "Gold price prediction: Why UBS forecast note cut 2026 target to ₹1.27 lakh/10 gms but still bullish for long-term",
+   "link": "https://www.livemint.com/market/commodities/gold-price-prediction-ubs-cuts-2026-target-to-rs-1-27-lakh-10-gram-after-recent-fall-but-still-bullish-for-longterm-11796446363223.html",
+   "source": "Mint – Markets",
+   "category": "India",
+   "published": "2026-12-05T05:07:53Z",
+   "summary": "UBS lowered its 2026 and 2027 average gold-price forecasts after higher real interest rates, a stronger US dollar and competition from equities weighed on bullion. It kept its end-2027 target at $5,000 an ounce and…",
+   "tags": [
+    "Rates",
+    "FX",
+    "Gold"
+   ]
+  },
+  {
+   "title": "In the wreckage of crypto, a warning for Wall Street’s tech boom",
+   "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/in-the-wreckage-of-crypto-a-warning-for-wall-streets-tech-boom/articleshow/136471398.cms",
+   "source": "Economic Times – Markets",
+   "category": "India",
+   "published": "2026-12-05T05:07:39Z",
+   "summary": "Wall Street is currently experiencing a downturn in technology stocks as fresh concerns about artificial intelligence arise. Investors are cautious about the potential profitability of AI investments and the recent…",
+   "tags": [
+    "Equities"
+   ]
+  },
+  {
+   "title": "Wall Street’s 23-hour trading shift: What it means for investors and the risks ahead",
+   "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/wall-streets-23-hour-trading-shift-what-it-means-for-investors-and-the-risks-ahead/slideshow/136471294.cms",
+   "source": "Economic Times – Markets",
+   "category": "India",
+   "published": "2026-12-05T04:45:41Z",
+   "summary": "Indian investors could soon trade eligible US stocks such as Nvidia, Apple, Microsoft and Tesla during their regular daytime hours, without having to stay awake late at night.",
+   "tags": [
+    "Equities"
+   ]
+  },
+  {
+   "title": "Berkshire’s stock after Buffett",
+   "link": "https://www.livemint.com/market/stock-market-news/berkshires-stock-after-buffett-11796445174550.html",
+   "source": "Mint – Markets",
+   "category": "India",
+   "published": "2026-12-05T04:38:01Z",
+   "summary": "Looking for an appealing conservative investment? BRK might, experts say, fit the bill.",
+   "tags": []
+  },
+  {
+   "title": "Sebi's new CAS rules kick in December 7: Here's what F&O traders should know",
+   "link": "https://economictimes.indiatimes.com/markets/stocks/news/sebis-new-cas-rules-kick-in-december-7-heres-what-fampo-traders-should-know/slideshow/136471127.cms",
+   "source": "Economic Times – Markets",
+   "category": "India",
+   "published": "2026-12-05T04:34:46Z",
+   "summary": "From December 7, expiring stock and index F&O contracts will be settled using volume-weighted average prices (VWAP) calculated during the 3 pm–3:30 pm trading window, instead of closing auction prices.",
+   "tags": []
+  },
+  {
+   "title": "Upcoming dividend, stock split, bonus issue record dates next week, Dec 7-11: Patanjali Foods, JOJO, CKK Retail, more",
+   "link": "https://www.livemint.com/market/stock-market-news/upcoming-dividend-stock-split-bonus-issue-record-dates-next-week-dec-7-11-patanjali-foods-jojo-ckk-retail-more-11796444162199.html",
+   "source": "Mint – Markets",
+   "category": "India",
+   "published": "2026-12-05T04:28:32Z",
+   "summary": "Several companies have corporate actions scheduled for December 8–11, 2026, including CKK Retail Mart’s 5:1 bonus issue, a Sukhjit Starch buyback, dividends from Steel City Securities and Patanjali Foods, stock splits,…",
+   "tags": []
+  },
+  {
+   "title": "Fed rate hike seen next week, with two on tap in 2027",
+   "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/fed-rate-hike-seen-next-week-with-two-on-tap-in-2027/articleshow/136470286.cms",
+   "source": "Economic Times – Markets",
+   "category": "India",
+   "published": "2026-12-05T03:54:16Z",
+   "summary": "US employers faced an unexpected job loss of 6,000 in November, affecting the labor market's stability and expectations. The Federal Reserve remains committed to raising interest rates despite the recent job market…",
+   "tags": [
+    "Rates",
+    "Fed"
+   ]
+  },
+  {
+   "title": "5 world market themes for the week ahead",
+   "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/5-world-market-themes-for-the-week-ahead/articleshow/136470268.cms",
+   "source": "Economic Times – Markets",
+   "category": "India",
+   "published": "2026-12-05T03:53:00Z",
+   "summary": "Central banks worldwide, including the US Federal Reserve, are preparing for key interest rate decisions. Investors are concerned about recent warnings regarding AI risks impacting various industries, including…",
+   "tags": [
+    "Rates",
+    "Fed"
+   ]
+  },
+  {
+   "title": "Indian equities may rebound in 2027, Nifty 50 seen at 28,500 as earnings growth accelerates: Goldman Sachs",
+   "link": "https://economictimes.indiatimes.com/markets/stocks/news/indian-equities-may-rebound-in-2027-nifty-50-seen-at-28500-as-earnings-growth-accelerates-goldman-sachs/articleshow/136470176.cms",
+   "source": "Economic Times – Markets",
+   "category": "India",
+   "published": "2026-12-05T03:47:38Z",
+   "summary": "Goldman Sachs Research envisions a robust rebound for Indian equities, projecting a NIFTY 50 index benchmark of 28,500 by 2027. Anticipated growth in corporate earnings is set to hit 15 percent in the years 2027 and…",
+   "tags": [
+    "Equities"
+   ]
+  },
+  {
+   "title": "Wall Street Week Ahead: Fed interest rate outlook set to test US stocks' fragile rebound",
    "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/wall-st-week-ahead-fed-interest-rate-outlook-set-to-test-us-stocks-fragile-rebound/articleshow/136470089.cms",
    "source": "Economic Times – Markets",
    "category": "India",
@@ -322,12 +481,12 @@
    ]
   },
   {
-   "title": "How much ££ on a Secret Santa present?",
+   "title": "How much do you spend on a Secret Santa present?",
    "link": "https://www.bbc.co.uk/news/videos/cv4gnr6kp3eeo?at_medium=RSS&at_campaign=rss",
    "source": "BBC Business",
    "category": "Global",
    "published": "2026-12-04T15:31:24Z",
-   "summary": "For this week's Money Question, we're asking people about Secret Santa presents - how much to spend and the worst present they've received...",
+   "summary": "For this week's Money Question, we're asking people about Secret Santa presents - how much to spend and the worst present they've received.",
    "tags": []
   },
   {
@@ -3954,147 +4113,6 @@
    "tags": [
     "Equities"
    ]
-  },
-  {
-   "title": "Dr. Reddy’s resumes commercial supplies of semaglutide",
-   "link": "https://www.thehindu.com/business/Industry/dr-reddys-resumes-commercial-supplies-of-semaglutide/article71766173.ece",
-   "source": "The Hindu – Business",
-   "category": "India",
-   "published": "2026-12-02T04:50:51Z",
-   "summary": "The issue has been resolved, following the completion of the required validation activities.",
-   "tags": []
-  },
-  {
-   "title": "Stock markets tumble in early trade; Sensex dives 725 points",
-   "link": "https://www.thehindu.com/business/markets/sensex-nifty-stock-markets-on-december-2-2026/article71767863.ece",
-   "source": "The Hindu – Business",
-   "category": "India",
-   "published": "2026-12-02T04:47:13Z",
-   "summary": "From the Sensex pack, Titan, Tata Consultancy Services, Tech Mahindra, Asian Paints, InterGlobe Aviation and Hindustan Unilever were among the major laggards",
-   "tags": [
-    "Equities"
-   ]
-  },
-  {
-   "title": "Marvell stock falls after earnings: 6 key things investors need to know",
-   "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/marvell-stock-falls-after-earnings-6-key-things-investors-need-to-know/slideshow/136359339.cms",
-   "source": "Economic Times – Markets",
-   "category": "India",
-   "published": "2026-12-02T04:45:01Z",
-   "summary": "Marvell Technology shares fell nearly 4% in extended trading despite reporting record third-quarter fiscal 2027 revenue growth of 52%. Strong data centre demand, declining gross margins, the proposed $115-billion…",
-   "tags": [
-    "Equities"
-   ]
-  },
-  {
-   "title": "Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy",
-   "link": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "category": "Global",
-   "published": "2026-12-02T04:40:45Z",
-   "summary": "The Nvidia CEO is facing questions from members of two congressional committees on Capitol Hill.",
-   "tags": []
-  },
-  {
-   "title": "Sun Pharma Share Price Live Updates: Sun Pharma Stock Price History",
-   "link": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/sun-pharma-share-price-today-live-updates-02-dec-2026/liveblog/136358894.cms",
-   "source": "Economic Times – Markets",
-   "category": "India",
-   "published": "2026-12-02T04:38:02Z",
-   "summary": "",
-   "tags": []
-  },
-  {
-   "title": "Britannia Share Price Live Updates: Britannia Stock Price History",
-   "link": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/britannia-stock-price-livestock-price-today-live-updates-02-dec-2026/liveblog/136358884.cms",
-   "source": "Economic Times – Markets",
-   "category": "India",
-   "published": "2026-12-02T04:37:54Z",
-   "summary": "",
-   "tags": []
-  },
-  {
-   "title": "IndusInd Bank Share Price Highlights: IndusInd Bank Stock Price History",
-   "link": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/indusind-bank-share-price-live-02-dec-2026/liveblog/136358872.cms",
-   "source": "Economic Times – Markets",
-   "category": "India",
-   "published": "2026-12-02T04:37:44Z",
-   "summary": "",
-   "tags": []
-  },
-  {
-   "title": "Divis Labs Share Price Live Updates: Divis Labs Stock Price History",
-   "link": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/divis-labs-stock-price-livestock-price-today-live-updates-02-dec-2026/liveblog/136358869.cms",
-   "source": "Economic Times – Markets",
-   "category": "India",
-   "published": "2026-12-02T04:37:41Z",
-   "summary": "",
-   "tags": []
-  },
-  {
-   "title": "Bajaj Finserv Share Price Highlights: Bajaj Finserv Stock Price History",
-   "link": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/bajaj-finserv-stock-price-live-updates-02-dec-2026/liveblog/136358855.cms",
-   "source": "Economic Times – Markets",
-   "category": "India",
-   "published": "2026-12-02T04:37:32Z",
-   "summary": "",
-   "tags": []
-  },
-  {
-   "title": "Eicher Motors Share Price Live Updates: Eicher Motors Stock Price History",
-   "link": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/eicher-motors-share-price-today-live-updates-02-dec-2026/liveblog/136358839.cms",
-   "source": "Economic Times – Markets",
-   "category": "India",
-   "published": "2026-12-02T04:37:19Z",
-   "summary": "",
-   "tags": []
-  },
-  {
-   "title": "Axis Bank Share Price Live Updates: Axis Bank Stock Price History",
-   "link": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/axis-bank-stock-price-live-updates-02-dec-2026/liveblog/136358829.cms",
-   "source": "Economic Times – Markets",
-   "category": "India",
-   "published": "2026-12-02T04:37:10Z",
-   "summary": "",
-   "tags": []
-  },
-  {
-   "title": "ITC Share Price Highlights: ITC Stock Price History",
-   "link": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/itc-share-price-today-live-02-dec-2026/liveblog/136358827.cms",
-   "source": "Economic Times – Markets",
-   "category": "India",
-   "published": "2026-12-02T04:37:09Z",
-   "summary": "",
-   "tags": []
-  },
-  {
-   "title": "Warren Buffett dies: Top 5 rules that ace investor used to apply before adding a stock in his portfolio",
-   "link": "https://www.livemint.com/market/stock-market-news/warren-buffett-dies-top-5-rules-that-ace-investor-used-to-check-before-adding-a-stock-in-his-portfolio-11796181605922.html",
-   "source": "Mint – Markets",
-   "category": "India",
-   "published": "2026-12-02T04:37:04Z",
-   "summary": "Warren Buffett top 5 investing lessons: One of the most important investing lessons that Oracle of Omaha followed through his life while investing in stocks was not mixing price and value of a share",
-   "tags": [
-    "Equities"
-   ]
-  },
-  {
-   "title": "NTPC Share Price Live Updates: NTPC Stock Price History",
-   "link": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/ntpc-stock-price-live-updates-02-dec-2026/liveblog/136358816.cms",
-   "source": "Economic Times – Markets",
-   "category": "India",
-   "published": "2026-12-02T04:36:57Z",
-   "summary": "",
-   "tags": []
-  },
-  {
-   "title": "UltraTech Cem Share Price Highlights: UltraTech Cem. Stock Price History",
-   "link": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/ultratech-cem-share-price-today-live-02-dec-2026/liveblog/136358808.cms",
-   "source": "Economic Times – Markets",
-   "category": "India",
-   "published": "2026-12-02T04:36:53Z",
-   "summary": "",
-   "tags": []
   }
  ]
 }
