@@ -1,7 +1,36 @@
 {
- "generated": "2026-12-04T21:58:30Z",
+ "generated": "2026-12-05T01:33:19Z",
  "errors": [],
  "items": [
+  {
+   "title": "Warren Buffett made billions - here's what you can learn from his approach to money",
+   "link": "https://www.bbc.co.uk/news/articles/ck879lwz3xl9o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "category": "Global",
+   "published": "2026-12-05T01:32:28Z",
+   "summary": "Experts say there are things ordinary people can learn from Buffett's approach to money - even if you're not a professional investor.",
+   "tags": []
+  },
+  {
+   "title": "Four large-cap stocks with strong revenue growth in Q2FY27",
+   "link": "https://www.livemint.com/market/stock-market-news/largecap-stocks-large-cap-stocks-in-india-large-cap-stocks-to-watch-11796373300721.html",
+   "source": "Mint – Markets",
+   "category": "India",
+   "published": "2026-12-05T01:30:22Z",
+   "summary": "Looking for largecap stocks to watch? These four companies from the BSE LargeCap index reported strong revenue growth in the September 2026 quarter.",
+   "tags": [
+    "Equities"
+   ]
+  },
+  {
+   "title": "Razorpay heads to IPO with a profitable core and costly new bets to fund",
+   "link": "https://www.livemint.com/market/ipo/razorpay-heads-to-ipo-with-a-profitable-core-and-costly-new-bets-to-fund-11796378553896.html",
+   "source": "Mint – Markets",
+   "category": "India",
+   "published": "2026-12-05T00:30:38Z",
+   "summary": "Razorpay plans to use 63% of its ₹2,700 crore IPO proceeds on technology and operating expenses, even as its profitable core business funds loss-making growth bets.",
+   "tags": []
+  },
   {
    "title": "Federal Reserve Board announces approval of application by First Bancorp",
    "link": "https://www.federalreserve.gov/newsevents/pressreleases/orders20261204a.htm",
@@ -91,6 +120,20 @@
    "summary": "GLOBAL-FOREX/ (UPDATE 5, GRAPHICS):FOREX-Dollar drops after jobs report but set for weekly gain",
    "tags": [
     "FX"
+   ]
+  },
+  {
+   "title": "Loans to turn costlier as RBI raises repo rate to 6%",
+   "link": "https://www.thehindu.com/business/Economy/rbi-mpc-monetary-policy-updates-december-4-2026/article71775878.ece",
+   "source": "The Hindu – Business",
+   "category": "India",
+   "published": "2026-12-04T19:40:52Z",
+   "summary": "Central bank hikes its lending rate by 50 bps to tame inflation; this is the second hike in three months; EMIs likely to increase; RBI Governor says outlook for GDP growth is ‘brighter’ at 7.5%",
+   "tags": [
+    "Inflation",
+    "Rates",
+    "Growth",
+    "RBI"
    ]
   },
   {
@@ -306,18 +349,6 @@
    "tags": [
     "Rates",
     "Equities",
-    "RBI"
-   ]
-  },
-  {
-   "title": "Reserve Bank of India MPC hikes repo rates by 50 basis points to 6%",
-   "link": "https://www.thehindu.com/business/Economy/rbi-mpc-monetary-policy-updates-december-4-2026/article71775878.ece",
-   "source": "The Hindu – Business",
-   "category": "India",
-   "published": "2026-12-04T14:37:44Z",
-   "summary": "With the rate hike, home, vehicle and corporate loans are set to become costlier, while EMIs for existing borrowers are also likely to increase",
-   "tags": [
-    "Rates",
     "RBI"
    ]
   },
@@ -4060,42 +4091,6 @@
    "summary": "Indian government bonds experienced a decline in early trading, reflecting a similar selloff in US Treasuries. This selloff has raised investor caution ahead of the upcoming Reserve Bank of India's policy decision.…",
    "tags": [
     "RBI"
-   ]
-  },
-  {
-   "title": "Why are Sensex, Nifty 50 falling today? 3 key triggers behind D-Street sell-off |Titan, TCS among top laggards",
-   "link": "https://www.livemint.com/market/stock-market-news/why-are-sensex-nifty-50-falling-today-3-key-triggers-behind-d-street-sell-off-titan-tcs-among-top-laggards-11796184512740.html",
-   "source": "Mint – Markets",
-   "category": "India",
-   "published": "2026-12-02T04:27:52Z",
-   "summary": "Indian benchmark indices opened lower on Wednesday as rising crude oil prices and US Treasury yields prompted profit-booking ahead of the RBI’s policy decision. The Nifty 50 fell 0.36% and the Sensex dropped 0.48% by…",
-   "tags": [
-    "Oil",
-    "Equities",
-    "RBI"
-   ]
-  },
-  {
-   "title": "Rupee declines 38 paise to 92.80 against U.S. dollar",
-   "link": "https://www.thehindu.com/business/markets/rupee-declines-38-paise-to-9280-against-us-dollar/article71767819.ece",
-   "source": "The Hindu – Business",
-   "category": "India",
-   "published": "2026-12-02T04:25:16Z",
-   "summary": "Foreign capital inflows provided some cushion to the local unit, even as domestic equity markets remained volatile ahead of the Reserve Bank's monetary policy decision, forex traders said",
-   "tags": [
-    "FX",
-    "Equities"
-   ]
-  },
-  {
-   "title": "HAL, SAIL among 10 PSU stocks that saw biggest rise in govt holding in Q2. How many do you own?",
-   "link": "https://economictimes.indiatimes.com/markets/stocks/news/hal-sail-among-10-psu-stocks-that-saw-biggest-rise-in-govt-holding-in-q2-how-many-do-you-own/slideshow/136358570.cms",
-   "source": "Economic Times – Markets",
-   "category": "India",
-   "published": "2026-12-02T04:24:28Z",
-   "summary": "The Government of India's (GOI) share of the total value of companies listed on the NSE declined to 8.39% as of September 30, 2026, from 8.88% as of June 30, 2026.",
-   "tags": [
-    "Equities"
    ]
   }
  ]
