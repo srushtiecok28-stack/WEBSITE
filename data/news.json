@@ -1,7 +1,48 @@
 {
- "generated": "2026-12-05T01:33:19Z",
+ "generated": "2026-12-05T04:13:03Z",
  "errors": [],
  "items": [
+  {
+   "title": "Wall St Week Ahead: Fed interest rate outlook set to test US stocks' fragile rebound",
+   "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/wall-st-week-ahead-fed-interest-rate-outlook-set-to-test-us-stocks-fragile-rebound/articleshow/136470089.cms",
+   "source": "Economic Times – Markets",
+   "category": "India",
+   "published": "2026-12-05T03:43:11Z",
+   "summary": "Next week, the Federal Reserve is expected to raise interest rates to combat high inflation pressures. The stock market has faced volatility, especially in AI-related shares, which have started to raise doubts. Recent…",
+   "tags": [
+    "Inflation",
+    "Rates",
+    "Equities",
+    "Fed"
+   ]
+  },
+  {
+   "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
+   "link": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "category": "Global",
+   "published": "2026-12-05T02:34:15Z",
+   "summary": "The US president called chips \"the most powerful weapon in the world\" and said Huang must be protected.",
+   "tags": []
+  },
+  {
+   "title": "The biggest revelations of Jensen Huang's week in Washington",
+   "link": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "category": "Global",
+   "published": "2026-12-05T02:08:26Z",
+   "summary": "The Nvidia boss was questioned for many hours by lawmakers in public and private hearings.",
+   "tags": []
+  },
+  {
+   "title": "IDFC First Bank to raise ₹ 7,500 crore",
+   "link": "https://www.thehindu.com/business/idfc-first-bank-to-raise-7500-crore/article71777540.ece",
+   "source": "The Hindu – Business",
+   "category": "India",
+   "published": "2026-12-05T01:58:56Z",
+   "summary": "At the time of allotment, the Bank will receive approximately 61% of the total proposed investment of ₹7,500 crore",
+   "tags": []
+  },
   {
    "title": "Warren Buffett made billions - here's what you can learn from his approach to money",
    "link": "https://www.bbc.co.uk/news/articles/ck879lwz3xl9o?at_medium=RSS&at_campaign=rss",
@@ -52,15 +93,6 @@
    "tags": [
     "Equities"
    ]
-  },
-  {
-   "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
-   "link": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "category": "Global",
-   "published": "2026-12-04T21:13:36Z",
-   "summary": "The US president called chips \"the most powerful weapon in the world\" and said Huang must be protected.",
-   "tags": []
   },
   {
    "title": "Chancellor confirms £1.2bn miners' pension cash move",
@@ -1777,15 +1809,6 @@
    "category": "Global",
    "published": "2026-12-04T00:09:49Z",
    "summary": "Shoppers share their thoughts on what makes a good gift exchange and how it can go wrong.",
-   "tags": []
-  },
-  {
-   "title": "The biggest revelations of Jensen Huang's week in Washington",
-   "link": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "category": "Global",
-   "published": "2026-12-03T22:51:27Z",
-   "summary": "The Nvidia boss was questioned for many hours by lawmakers in public and private hearings.",
    "tags": []
   },
   {
@@ -4072,26 +4095,6 @@
    "published": "2026-12-02T04:36:53Z",
    "summary": "",
    "tags": []
-  },
-  {
-   "title": "SBI Share Price Live Updates: SBI Stock Price History",
-   "link": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/sbi-stock-price-live-updates-02-dec-2026/liveblog/136358774.cms",
-   "source": "Economic Times – Markets",
-   "category": "India",
-   "published": "2026-12-02T04:36:19Z",
-   "summary": "",
-   "tags": []
-  },
-  {
-   "title": "India bonds fall as Treasury selloff adds to caution before RBI decision",
-   "link": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-fall-as-treasury-selloff-adds-to-caution-before-rbi-decision/articleshow/136358616.cms",
-   "source": "Economic Times – Markets",
-   "category": "India",
-   "published": "2026-12-02T04:34:34Z",
-   "summary": "Indian government bonds experienced a decline in early trading, reflecting a similar selloff in US Treasuries. This selloff has raised investor caution ahead of the upcoming Reserve Bank of India's policy decision.…",
-   "tags": [
-    "RBI"
-   ]
   }
  ]
 }
