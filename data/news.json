@@ -1,7 +1,79 @@
 {
- "generated": "2026-12-22T16:42:38Z",
+ "generated": "2026-12-22T23:00:32Z",
  "errors": [],
  "items": [
+  {
+   "title": "Gold Drop Extends as Traders Weigh Energy-Driven Inflation Risks",
+   "link": "https://www.livemint.com/market/gold-drop-extends-as-traders-weigh-energy-driven-inflation-risks-11797977297084.html",
+   "source": "Mint – Markets",
+   "category": "India",
+   "published": "2026-12-22T22:08:16Z",
+   "summary": "Gold slid as rising energy prices stoked inflation concerns and reinforced bets the Federal Reserve would need to raise interest-rates.",
+   "tags": [
+    "Inflation",
+    "Gold",
+    "Fed"
+   ]
+  },
+  {
+   "title": "Bitcoin Rallies After Anthropic Research on Quantum Threat",
+   "link": "https://www.livemint.com/market/bitcoin-rallies-after-anthropic-research-on-quantum-threat-11797976079200.html",
+   "source": "Mint – Markets",
+   "category": "India",
+   "published": "2026-12-22T21:47:58Z",
+   "summary": "Bitcoin rallied after Anthropic published research on GitHub — a popular collaboration platform for software platform developers — examining how digital wallets could withstand the threat of quantum computing.",
+   "tags": []
+  },
+  {
+   "title": "Share Energy set to increase electricity prices by 21%",
+   "link": "https://www.bbc.co.uk/news/articles/cxm224ey379lo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "category": "Global",
+   "published": "2026-12-22T21:37:36Z",
+   "summary": "The supplier says it can no longer \"absorb\" an increase to the wholesale cost of electricity.",
+   "tags": []
+  },
+  {
+   "title": "US yields subdued as oil climb offsets drop in stocks",
+   "link": "https://www.livemint.com/market/us-yields-subdued-as-oil-climb-offsets-drop-in-stocks-11797968560014.html",
+   "source": "Mint – Markets",
+   "category": "India",
+   "published": "2026-12-22T19:42:39Z",
+   "summary": "USA-BONDS/ (UPDATE 1, GRAPHIC):TREASURIES-US yields subdued as oil climb offsets drop in stocks",
+   "tags": [
+    "Equities"
+   ]
+  },
+  {
+   "title": "India's RBI consults banks on rebuilding Forex reserves without hurting rupee, sources say",
+   "link": "https://www.thehindu.com/business/Industry/indias-rbi-consults-banks-on-rebuilding-forex-reserves-without-hurting-rupee-sources-say/article71846555.ece",
+   "source": "The Hindu – Business",
+   "category": "India",
+   "published": "2026-12-22T17:32:31Z",
+   "summary": "",
+   "tags": [
+    "FX",
+    "RBI"
+   ]
+  },
+  {
+   "title": "Aditya Birla Group completes ₹17,200 crore Sprng Energy acquisition from Shell",
+   "link": "https://www.thehindu.com/business/Industry/aditya-birla-group-completes-17200-crore-sprng-energy-acquisition-from-shell/article71846534.ece",
+   "source": "The Hindu – Business",
+   "category": "India",
+   "published": "2026-12-22T17:26:22Z",
+   "summary": "The transaction, announced on July 13, 2026, valued Sprng Energy at an enterprise value of ₹17,200 crore. Shell separately confirmed that it received $1.6 billion in cash proceeds upon completion",
+   "tags": []
+  },
+  {
+   "title": "Gold, silver prices fall on MCX: Why are bullion rates declining? Key factors investors should watch",
+   "link": "https://www.livemint.com/market/commodities/gold-silver-prices-fall-on-mcx-why-are-bullion-rates-declining-key-factors-investors-should-watch-11797958398424.html",
+   "source": "Mint – Markets",
+   "category": "India",
+   "published": "2026-12-22T17:25:15Z",
+   "summary": "Market participants attributed the decline to rising bond yields, concerns over US monetary policy and reduced demand for safe-haven assets. Silver also faced additional pressure from concerns surrounding industrial…",
+   "tags": []
+  },
   {
    "title": "Crude oil imports fall 6.2%, but import bill surges 54%",
    "link": "https://www.thehindu.com/business/Economy/crude-oil-imports-fall-62-but-import-bill-surges-54/article71846386.ece",
@@ -45,12 +117,12 @@
    "tags": []
   },
   {
-   "title": "Vedanta Aluminium share buyback: Stock repurchase plan size, per share price and record date - Full details",
+   "title": "Vedanta Aluminium share buyback: Stock repurchase plan size, per-share price and record date — full details",
    "link": "https://www.livemint.com/market/stock-market-news/vedanta-aluminium-share-buyback-stock-repurchase-plan-size-per-share-price-and-record-date-full-details-11797955024073.html",
    "source": "Mint – Markets",
    "category": "India",
    "published": "2026-12-22T16:01:39Z",
-   "summary": "Vedanta Aluminium approved a ₹3,400 crore share buyback of up to 8 crore shares at ₹425 apiece, a 23.6% premium to the December 22 closing price. The tender offer’s record date is December 29, with December 28 the last…",
+   "summary": "Vedanta Aluminium approved a ₹3,400-crore share buyback of up to 8 crore shares at ₹425 apiece, a 23.6% premium to the December 22 closing price. The tender offer’s record date is December 29, with December 28 as the…",
    "tags": [
     "Equities"
    ]
@@ -197,7 +269,7 @@
    ]
   },
   {
-   "title": "US Stock Market live: US stocks fall as chip export curbs trigger AI trade selloff",
+   "title": "US Stock Market Highlights: Nasdaq falls over 1% on chip-export curbs, Nvidia downgrade",
    "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/stock-market-live-updates-dow-jones-nasdaq-sp-500-nvidia-intel-broadcom-amd-micron-microsoft-apple-meta-us-stock-market-today-chip-stocks-export-controls-ai-trade-pce-inflation-data-federal-reserve-interest-rates-treasury-yields-wall-street-news-22nd-december-2026/liveblog/136952917.cms",
    "source": "Economic Times – Markets",
    "category": "India",
@@ -4069,75 +4141,6 @@
    "tags": [
     "Equities"
    ]
-  },
-  {
-   "title": "Multibagger small-cap stock hits 52-week high, quadruples investor wealth in 8 months; up 144% in 2026 | Check target",
-   "link": "https://www.livemint.com/market/stock-market-news/multibagger-small-cap-stock-hits-52-week-high-quadruples-investor-wealth-in-8-months-up-144-in-2026-check-target-11797575025151.html",
-   "source": "Mint – Markets",
-   "category": "India",
-   "published": "2026-12-18T07:18:52Z",
-   "summary": "Shalimar Paints hit a 52-week high ₹153.75 on Friday, rising more than 347% from its April low. Promoter debt repayment and a ₹138.41 crore Gujarat tender boosted sentiment, while Anand Rathi and Centrum maintained Buy…",
-   "tags": []
-  },
-  {
-   "title": "Artificial Intelligence data centres are getting digital twins before they are built",
-   "link": "https://www.thehindu.com/business/Industry/artificial-intelligence-data-centres-are-getting-digital-twins-before-they-are-built/article71826262.ece",
-   "source": "The Hindu – Business",
-   "category": "India",
-   "published": "2026-12-18T07:00:03Z",
-   "summary": "Deloitte India, HCLTech and Ola Electric are developing virtual models to simulate data centre infrastructure, as companies seek to tackle the growing complexity of powering and cooling AI systems",
-   "tags": []
-  },
-  {
-   "title": "EU fines TikTok 1.9 bn euros over 'harmful' design",
-   "link": "https://www.thehindu.com/business/eu-fines-tiktok-19-bn-euros-over-harmful-design/article71830137.ece",
-   "source": "The Hindu – Business",
-   "category": "India",
-   "published": "2026-12-18T06:59:28Z",
-   "summary": "Brussels also ordered changes to the Chinese-owned platform's design, including disabling addictive features such as endless scrolling and preventing minors from using the platform at night, or face further fines",
-   "tags": [
-    "FX"
-   ]
-  },
-  {
-   "title": "Rs 1 crore to over Rs 13 crore: India's 10 biggest wealth creators",
-   "link": "https://economictimes.indiatimes.com/markets/stocks/rs-1-crore-to-over-rs-13-crore-indias-10-biggest-wealth-creators/videoshow/136842704.cms",
-   "source": "Economic Times – Markets",
-   "category": "India",
-   "published": "2026-12-18T06:57:02Z",
-   "summary": "",
-   "tags": []
-  },
-  {
-   "title": "IPO Listings Today: OYO vs Atomberg Technologies; Check gains, discount, share price band | buy, sell or hold?",
-   "link": "https://www.livemint.com/market/stock-market-news/ipo-listings-today-oyo-vs-atomberg-technologies-check-gains-discount-share-price-band-buy-sell-or-hold-11797574757305.html",
-   "source": "Mint – Markets",
-   "category": "India",
-   "published": "2026-12-18T06:41:14Z",
-   "summary": "IPO Listings Today: OYO and Atomberg Technologies made their stock market debut on December 18, with both shares listing at a premium to their IPO issue prices. However, Atomberg outperformed OYO with significantly…",
-   "tags": [
-    "Equities"
-   ]
-  },
-  {
-   "title": "Unichem Laboratories shares rally 30% in 2 sessions after USFDA update; technical analysts decode outlook and key levels",
-   "link": "https://www.livemint.com/market/stock-market-news/unichem-laboratories-shares-rally-30-in-2-sessions-after-usfda-update-technical-analysts-decode-outlook-and-key-levels-11797571909712.html",
-   "source": "Mint – Markets",
-   "category": "India",
-   "published": "2026-12-18T06:37:56Z",
-   "summary": "Unichem Laboratories shares rose about 30% in two sessions after the USFDA classified its Goa facility inspection as Voluntary Action Indicated and issued an Establishment Inspection Report. The update eased enforcement…",
-   "tags": [
-    "Equities"
-   ]
-  },
-  {
-   "title": "Buyback after demerger: Vedanta Group company set to announce 1st share repurchase after listing; do you own?",
-   "link": "https://www.livemint.com/market/stock-market-news/buyback-after-demerger-vedanta-group-company-set-to-announce-1st-share-repurchase-after-listing-do-you-own-11797574751688.html",
-   "source": "Mint – Markets",
-   "category": "India",
-   "published": "2026-12-18T06:29:17Z",
-   "summary": "Buyback after demerger: Vedanta Aluminium Metal was demerged from Vedanta Limited and listed in June 2026. Vedanta Aluminium Metal has announced that a bord meeting is scheduled to take place on December 22 to announce…",
-   "tags": []
   }
  ]
 }
